@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($dll = \"C:\\\\Program Files\\\\Teledyne DALSA\\\\Sapera\\\\Components\\\\NET\\\\Bin\\\\DALSA.SaperaLT.SapClassBasic.dll\"; if \\(Test-Path $dll\\) { $f = Get-Item $dll; \"EXISTS\"; \"Size: $\\($f.Length\\)\"; \"LastWrite: $\\($f.LastWriteTime\\)\"; $v = \\(Get-ItemProperty $dll\\).VersionInfo; \"FileVersion: $\\($v.FileVersion\\)\"; \"ProductVersion: $\\($v.ProductVersion\\)\"; \"FileDescription: $\\($v.FileDescription\\)\" } else { \"MISSING\" })",
+      "Bash(dotnet build *)",
+      "Bash(dotnet run *)",
+      "Bash(ls \"C:/Users/SBI/.claude/projects/C--Users-SBI-Desktop-SAPNEWAPP/memory/\" 2>&1 || echo \"empty\")",
+      "PowerShell(\"SAPERADIR=$env:SAPERADIR\"; \"GENICAM_ROOT=$env:GENICAM_ROOT\"; \"\"; \"PATH segments containing 'DALSA' or 'Sapera':\"; \\($env:PATH -split ';'\\) | Where-Object { $_ -match 'DALSA' -or $_ -match 'Sapera' })",
+      "Bash(\"C:/Users/SBI/Desktop/SAPNEWAPP/SapCameraApp/bin/x64/Debug/SapCameraApp.exe\")",
+      "Bash(xargs wc -l)",
+      "Bash(tasklist)",
+      "Bash(grep -nB1 \"SapBufferWithTrash\" \"C:\\\\Users\\\\SBI\\\\Desktop\\\\SAPNEWAPP\\\\SaperaApi.md\")"
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|c:\\users\\sbi\\desktop\\sapnewapp\\sapcameraapp\\services\\calibrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|solutionrelative:sapcameraapp\\services\\calibrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|c:\\users\\sbi\\desktop\\sapnewapp\\sapcameraapp\\services\\profileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|solutionrelative:sapcameraapp\\services\\profileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|c:\\users\\sbi\\desktop\\sapnewapp\\sapcameraapp\\services\\iprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|solutionrelative:sapcameraapp\\services\\iprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|c:\\users\\sbi\\desktop\\sapnewapp\\sapcameraapp\\services\\viewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|solutionrelative:sapcameraapp\\services\\viewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|c:\\users\\sbi\\desktop\\sapnewapp\\sapcameraapp\\views\\liveimagepanel.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|solutionrelative:sapcameraapp\\views\\liveimagepanel.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|c:\\users\\sbi\\desktop\\sapnewapp\\sapcameraapp\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|solutionrelative:sapcameraapp\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|c:\\users\\sbi\\desktop\\sapnewapp\\sapcameraapp\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|solutionrelative:sapcameraapp\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|c:\\users\\sbi\\desktop\\sapnewapp\\sapcameraapp\\viewmodels\\calibrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|solutionrelative:sapcameraapp\\viewmodels\\calibrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|c:\\users\\sbi\\desktop\\sapnewapp\\sapcameraapp\\services\\cameraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A1D8B7E-3F2A-4D8B-9C5F-1E2A3B4C5D6E}|SapCameraApp\\SapCameraApp.csproj|solutionrelative:sapcameraapp\\services\\cameraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProfileService.cs",
+              "DocumentMoniker": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Services\\ProfileService.cs",
+              "RelativeDocumentMoniker": "SapCameraApp\\Services\\ProfileService.cs",
+              "ToolTip": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Services\\ProfileService.cs",
+              "RelativeToolTip": "SapCameraApp\\Services\\ProfileService.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAmwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T09:20:06.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ViewerService.cs",
+              "DocumentMoniker": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Services\\ViewerService.cs",
+              "RelativeDocumentMoniker": "SapCameraApp\\Services\\ViewerService.cs",
+              "ToolTip": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Services\\ViewerService.cs",
+              "RelativeToolTip": "SapCameraApp\\Services\\ViewerService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T07:37:44.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProfileService.cs",
+              "DocumentMoniker": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Services\\IProfileService.cs",
+              "RelativeDocumentMoniker": "SapCameraApp\\Services\\IProfileService.cs",
+              "ToolTip": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Services\\IProfileService.cs",
+              "RelativeToolTip": "SapCameraApp\\Services\\IProfileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T07:38:18.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LiveImagePanel.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Views\\LiveImagePanel.xaml.cs",
+              "RelativeDocumentMoniker": "SapCameraApp\\Views\\LiveImagePanel.xaml.cs",
+              "ToolTip": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Views\\LiveImagePanel.xaml.cs",
+              "RelativeToolTip": "SapCameraApp\\Views\\LiveImagePanel.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T07:37:22.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SapCameraApp\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "SapCameraApp\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T10:10:24.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CalibrationViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\ViewModels\\CalibrationViewModel.cs",
+              "RelativeDocumentMoniker": "SapCameraApp\\ViewModels\\CalibrationViewModel.cs",
+              "ToolTip": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\ViewModels\\CalibrationViewModel.cs",
+              "RelativeToolTip": "SapCameraApp\\ViewModels\\CalibrationViewModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAjwCMAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T12:10:09.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "SapCameraApp\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "SapCameraApp\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-26T12:09:50.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalibrationService.cs",
+              "DocumentMoniker": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Services\\CalibrationService.cs",
+              "RelativeDocumentMoniker": "SapCameraApp\\Services\\CalibrationService.cs",
+              "ToolTip": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Services\\CalibrationService.cs",
+              "RelativeToolTip": "SapCameraApp\\Services\\CalibrationService.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAiwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T09:27:20.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAALoUAAAAAAAAAAD4v8gUAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-05-23T07:16:00.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CameraService.cs",
+              "DocumentMoniker": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Services\\CameraService.cs",
+              "RelativeDocumentMoniker": "SapCameraApp\\Services\\CameraService.cs",
+              "ToolTip": "C:\\Users\\SBI\\Desktop\\SAPNEWAPP\\SapCameraApp\\Services\\CameraService.cs",
+              "RelativeToolTip": "SapCameraApp\\Services\\CameraService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAawBkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T07:15:32.825Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

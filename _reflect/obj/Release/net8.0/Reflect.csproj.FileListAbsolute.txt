@@ -1,0 +1,17 @@
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\bin\Release\net8.0\Reflect.exe
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\bin\Release\net8.0\Reflect.deps.json
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\bin\Release\net8.0\Reflect.runtimeconfig.json
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\bin\Release\net8.0\Reflect.dll
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\bin\Release\net8.0\Reflect.pdb
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\bin\Release\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\Reflect.csproj.AssemblyReference.cache
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\Reflect.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\Reflect.AssemblyInfoInputs.cache
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\Reflect.AssemblyInfo.cs
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\Reflect.csproj.CoreCompileInputs.cache
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\Reflect.csproj.Up2Date
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\Reflect.dll
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\refint\Reflect.dll
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\Reflect.pdb
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\Reflect.genruntimeconfig.cache
+C:\Users\SBI\Desktop\SAPNEWAPP\_reflect\obj\Release\net8.0\ref\Reflect.dll

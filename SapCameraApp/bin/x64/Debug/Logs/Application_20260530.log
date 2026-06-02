@@ -1,0 +1,836 @@
+﻿12:04:00.516 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260530.log
+12:04:00.516 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+12:04:00.517 [Info ] Sapera         DisplayStatusMode = Log
+12:04:00.518 [Info ] Sapera         Library version = 9.12.0.2431
+12:04:00.520 [Info ] Telemetry      Telemetry timer starting (500 ms)
+12:04:00.920 [Info ] ViewerService  Host panel attached. HWND=207B2 client=200x100
+12:04:09.713 [Info ] Shutdown       OnExit
+12:29:49.657 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260530.log
+12:29:49.657 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+12:29:49.659 [Info ] Sapera         DisplayStatusMode = Log
+12:29:49.659 [Info ] Sapera         Library version = 9.12.0.2431
+12:29:49.661 [Info ] Telemetry      Telemetry timer starting (500 ms)
+12:29:49.974 [Info ] ViewerService  Host panel attached. HWND=40902 client=200x100
+12:30:05.707 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+12:30:08.574 [Info ] CameraService  State -> Connecting
+12:30:08.576 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+12:30:10.762 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+12:30:10.763 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+12:30:10.764 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+12:30:10.764 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+12:30:10.764 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+12:30:10.764 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+12:30:10.765 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+12:30:10.797 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+12:30:10.918 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+12:30:10.918 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+12:30:10.918 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+12:30:10.919 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+12:30:15.109 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+12:30:15.225 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+12:30:15.226 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+12:30:15.227 [Info ] CameraService    Feature 'Gain': AVAILABLE
+12:30:15.227 [Info ] CameraService    Feature 'GainRaw': not present
+12:30:15.227 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+12:30:15.227 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+12:30:15.227 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+12:30:15.227 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+12:30:15.227 [Info ] CameraService  Camera resolution / pixel-format probe:
+12:30:15.285 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+12:30:15.285 [Info ] CameraService    OffsetX: not present
+12:30:15.337 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+12:30:15.337 [Info ] CameraService    OffsetY: not present
+12:30:15.337 [Info ] CameraService    SensorWidth: not present
+12:30:15.337 [Info ] CameraService    SensorHeight: not present
+12:30:15.698 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+12:30:15.698 [Info ] CameraService    HeightMax: not present
+12:30:15.802 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+12:30:15.805 [Info ] CameraService  State -> Connected
+12:30:15.809 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+12:30:15.841 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+12:30:15.841 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+12:30:15.848 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+12:30:15.859 [Info ] ViewerService  SapView.Create OK
+12:30:15.867 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+12:30:15.867 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+12:30:15.867 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+12:30:15.935 [Info ] ViewerService  Viewer chain ready
+12:30:15.938 [Debug] FeatureService SapFeature probe created
+12:30:15.938 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+12:30:16.168 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+12:30:16.169 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+12:30:16.249 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=1 incr=0 unit=''
+12:30:16.249 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=0 incr=1 unit=''
+12:30:16.249 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=14.999 incr=0 unit=''
+12:30:16.250 [Info ] FeatureService Periodic feature reload started (1000 ms)
+12:30:16.356 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+12:30:16.356 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+12:30:16.356 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+12:30:16.614 [Info ] CalibrationService Initial camera FFC state: Mode=ON Target=170 PrnuStatus='Good'
+12:30:16.769 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'Basic'
+12:30:16.924 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_4096'
+12:30:17.132 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+12:30:17.339 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+12:30:17.341 [Debug] CalibrationService Phase -> Idle
+12:30:17.665 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+12:30:17.665 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+12:30:19.724 [Info ] ViewerService  Xfer.Grab()
+12:30:42.215 [Info ] ProfileService Line profile sampling started
+12:34:07.666 [Info ] ProfileService Line profile sampling stopped
+12:34:07.782 [Info ] Shutdown       OnExit
+12:34:07.784 [Debug] FeatureService Periodic feature reload stopped
+12:34:07.784 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+12:34:07.912 [Debug] CameraService  Camera SapLocation disposed
+12:34:07.982 [Debug] CameraService  Grabber SapLocation disposed
+12:37:30.709 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260530.log
+12:37:30.709 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+12:37:30.710 [Info ] Sapera         DisplayStatusMode = Log
+12:37:30.710 [Info ] Sapera         Library version = 9.12.0.2431
+12:37:30.713 [Info ] Telemetry      Telemetry timer starting (500 ms)
+12:37:31.029 [Info ] ViewerService  Host panel attached. HWND=D0974 client=200x100
+12:37:37.451 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+12:37:38.793 [Info ] CameraService  State -> Connecting
+12:37:38.795 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+12:37:41.004 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+12:37:41.006 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+12:37:41.006 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+12:37:41.006 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+12:37:41.007 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+12:37:41.007 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+12:37:41.007 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+12:37:41.015 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+12:37:41.132 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+12:37:41.132 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+12:37:41.132 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+12:37:41.132 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+12:37:45.315 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+12:37:45.430 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+12:37:45.432 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+12:37:45.432 [Info ] CameraService    Feature 'Gain': AVAILABLE
+12:37:45.432 [Info ] CameraService    Feature 'GainRaw': not present
+12:37:45.432 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+12:37:45.432 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+12:37:45.432 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+12:37:45.433 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+12:37:45.433 [Info ] CameraService  Camera resolution / pixel-format probe:
+12:37:45.488 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+12:37:45.488 [Info ] CameraService    OffsetX: not present
+12:37:45.540 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+12:37:45.540 [Info ] CameraService    OffsetY: not present
+12:37:45.540 [Info ] CameraService    SensorWidth: not present
+12:37:45.540 [Info ] CameraService    SensorHeight: not present
+12:37:45.901 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+12:37:45.901 [Info ] CameraService    HeightMax: not present
+12:37:46.006 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+12:37:46.008 [Info ] CameraService  State -> Connected
+12:37:46.012 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+12:37:46.048 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+12:37:46.049 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+12:37:46.055 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+12:37:46.067 [Info ] ViewerService  SapView.Create OK
+12:37:46.068 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+12:37:46.068 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+12:37:46.068 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+12:37:46.135 [Info ] ViewerService  Viewer chain ready
+12:37:46.146 [Debug] FeatureService SapFeature probe created
+12:37:46.157 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+12:37:46.225 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+12:37:46.228 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+12:37:46.468 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=1 incr=0 unit=''
+12:37:46.468 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=0 incr=1 unit=''
+12:37:46.468 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=14.999 incr=0 unit=''
+12:37:46.468 [Info ] FeatureService Periodic feature reload started (1000 ms)
+12:37:46.573 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+12:37:46.574 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+12:37:46.574 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+12:37:46.833 [Info ] CalibrationService Initial camera FFC state: Mode=ON Target=170 PrnuStatus='Good'
+12:37:46.988 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'Basic'
+12:37:47.143 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_4096'
+12:37:47.350 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+12:37:47.556 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+12:37:47.558 [Debug] CalibrationService Phase -> Idle
+12:37:47.720 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+12:37:47.721 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+12:37:51.791 [Info ] ViewerService  Xfer.Grab()
+12:37:55.409 [Info ] ProfileService Line profile sampling started
+12:38:25.241 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:38:50.873 [Info ] ViewerService  Xfer.Grab()
+12:38:54.007 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:39:01.018 [Info ] ViewerService  Xfer.Grab()
+12:39:04.091 [Info ] FeatureService Set Gain: 1 → 3.493896484375 (requested 3.4939759036144578)
+12:39:04.246 [Debug] FeatureService BlackLevel range shifted: [-32.00..31.00] → [-113.00..110.00]
+12:39:09.512 [Info ] FeatureService Set Gain: 3.493896484375 → 1 (requested 1)
+12:39:09.667 [Debug] FeatureService BlackLevel range shifted: [-113.00..110.00] → [-32.00..31.00]
+12:39:14.295 [Debug] CalibrationService Phase -> CapturingFpn
+12:39:14.296 [Info ] CalibrationService CalibrateFPN: pausing acquisition (camera locks FFC features during DMA)
+12:39:14.297 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:39:14.333 [Info ] CalibrationService Writing command flatfieldCalibrationFPN ← true
+12:39:16.715 [Warn ] CalibrationService flatfieldCalibrationFPN write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException Error 0xffffbfe2 writing register at a)
+12:39:16.715 [Info ] CalibrationService CalibrateFPN: resuming acquisition
+12:39:16.715 [Info ] ViewerService  Xfer.Grab()
+12:39:16.716 [Debug] CalibrationService Phase -> Idle
+12:39:17.953 [Debug] CalibrationService Phase -> CapturingPrnu
+12:39:17.953 [Info ] CalibrationService CalibratePRNU: pausing acquisition (camera locks FFC features during DMA)
+12:39:17.954 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:39:18.150 [Info ] CalibrationService Writing command flatfieldCalibrationPRNU ← true
+12:39:20.168 [Warn ] CalibrationService flatfieldCalibrationPRNU write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException clpReadRegister 0x8008 => GenCP Host E)
+12:39:20.168 [Info ] CalibrationService CalibratePRNU: resuming acquisition
+12:39:20.168 [Info ] ViewerService  Xfer.Grab()
+12:39:20.169 [Debug] CalibrationService Phase -> Idle
+12:39:27.425 [Info ] ProfileService Line profile sampling stopped
+12:39:32.049 [Info ] ProfileService Line profile sampling started
+12:39:34.032 [Info ] ProfileService Line profile sampling stopped
+12:39:37.163 [Info ] Shutdown       OnExit
+12:39:37.166 [Debug] FeatureService Periodic feature reload stopped
+12:39:37.166 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+12:39:37.269 [Debug] CameraService  Camera SapLocation disposed
+12:39:37.336 [Debug] CameraService  Grabber SapLocation disposed
+12:42:43.349 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260530.log
+12:42:43.349 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+12:42:43.350 [Info ] Sapera         DisplayStatusMode = Log
+12:42:43.350 [Info ] Sapera         Library version = 9.12.0.2431
+12:42:43.353 [Info ] Telemetry      Telemetry timer starting (500 ms)
+12:42:43.663 [Info ] ViewerService  Host panel attached. HWND=80902 client=200x100
+12:43:17.252 [Info ] Shutdown       OnExit
+12:43:20.430 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260530.log
+12:43:20.430 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+12:43:20.432 [Info ] Sapera         DisplayStatusMode = Log
+12:43:20.432 [Info ] Sapera         Library version = 9.12.0.2431
+12:43:20.434 [Info ] Telemetry      Telemetry timer starting (500 ms)
+12:43:20.738 [Info ] ViewerService  Host panel attached. HWND=8096A client=200x100
+12:43:24.854 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+12:43:26.442 [Info ] CameraService  State -> Connecting
+12:43:26.446 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+12:43:28.607 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+12:43:28.609 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+12:43:28.609 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+12:43:28.609 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+12:43:28.610 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+12:43:28.610 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+12:43:28.611 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+12:43:28.618 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+12:43:28.735 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+12:43:28.736 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+12:43:28.736 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+12:43:28.736 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+12:43:32.939 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+12:43:33.054 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+12:43:33.055 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+12:43:33.055 [Info ] CameraService    Feature 'Gain': AVAILABLE
+12:43:33.055 [Info ] CameraService    Feature 'GainRaw': not present
+12:43:33.055 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+12:43:33.055 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+12:43:33.055 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+12:43:33.057 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+12:43:33.057 [Info ] CameraService  Camera resolution / pixel-format probe:
+12:43:33.109 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+12:43:33.109 [Info ] CameraService    OffsetX: not present
+12:43:33.161 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+12:43:33.161 [Info ] CameraService    OffsetY: not present
+12:43:33.161 [Info ] CameraService    SensorWidth: not present
+12:43:33.161 [Info ] CameraService    SensorHeight: not present
+12:43:33.522 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+12:43:33.522 [Info ] CameraService    HeightMax: not present
+12:43:33.625 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+12:43:33.626 [Info ] CameraService  State -> Connected
+12:43:33.637 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+12:43:33.670 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+12:43:33.670 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+12:43:33.677 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+12:43:33.680 [Info ] ViewerService  SapView.Create OK
+12:43:33.681 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+12:43:33.681 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+12:43:33.681 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+12:43:33.747 [Info ] ViewerService  Viewer chain ready
+12:43:33.750 [Debug] FeatureService SapFeature probe created
+12:43:33.750 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+12:43:33.940 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+12:43:33.942 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+12:43:34.060 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=1 incr=0 unit=''
+12:43:34.060 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=0 incr=1 unit=''
+12:43:34.060 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=14.999 incr=0 unit=''
+12:43:34.060 [Info ] FeatureService Periodic feature reload started (1000 ms)
+12:43:34.167 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+12:43:34.167 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+12:43:34.167 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+12:43:34.425 [Info ] CalibrationService Initial camera FFC state: Mode=ON Target=170 PrnuStatus='Clipping'
+12:43:34.580 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'Basic'
+12:43:34.734 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_4096'
+12:43:34.940 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+12:43:35.146 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+12:43:35.166 [Debug] CalibrationService Phase -> Idle
+12:43:35.449 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+12:43:35.449 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+12:43:38.399 [Info ] ViewerService  Xfer.Grab()
+12:43:43.729 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+12:43:43.730 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:43:43.932 [Info ] CalibrationService Writing flatfieldCorrectionMode ← Off (via bool overload, falls back to string)
+12:43:44.870 [Info ] CalibrationService SetMode: resuming acquisition
+12:43:44.870 [Info ] ViewerService  Xfer.Grab()
+12:43:51.396 [Info ] ProfileService Line profile sampling started
+12:43:58.852 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:45:09.217 [Info ] ViewerService  Xfer.Grab()
+12:45:19.206 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:45:21.418 [Info ] ViewerService  Xfer.Grab()
+12:45:45.424 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:45:47.449 [Info ] ViewerService  Xfer.Grab()
+12:46:14.371 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+12:46:14.371 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:46:14.485 [Info ] CalibrationService Writing flatfieldCorrectionMode ← On (via bool overload, falls back to string)
+12:46:15.320 [Info ] CalibrationService SetMode: resuming acquisition
+12:46:15.322 [Info ] ViewerService  Xfer.Grab()
+12:46:20.568 [Debug] CalibrationService Phase -> CapturingFpn
+12:46:20.568 [Info ] CalibrationService CalibrateFPN: pausing acquisition (camera locks FFC features during DMA)
+12:46:20.568 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:46:20.650 [Info ] CalibrationService Writing command flatfieldCalibrationFPN ← true
+12:46:23.033 [Warn ] CalibrationService flatfieldCalibrationFPN write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException Error 0xffffbfe2 writing register at a)
+12:46:23.033 [Info ] CalibrationService CalibrateFPN: resuming acquisition
+12:46:23.033 [Info ] ViewerService  Xfer.Grab()
+12:46:23.034 [Debug] CalibrationService Phase -> Idle
+12:46:25.230 [Debug] CalibrationService Phase -> CapturingPrnu
+12:46:25.230 [Info ] CalibrationService CalibratePRNU: pausing acquisition (camera locks FFC features during DMA)
+12:46:25.230 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:46:25.286 [Info ] CalibrationService Writing command flatfieldCalibrationPRNU ← true
+12:46:27.300 [Warn ] CalibrationService flatfieldCalibrationPRNU write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException clpReadRegister 0x8008 => GenCP Host E)
+12:46:27.300 [Info ] CalibrationService CalibratePRNU: resuming acquisition
+12:46:27.301 [Info ] ViewerService  Xfer.Grab()
+12:46:27.302 [Debug] CalibrationService Phase -> Idle
+12:46:46.700 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+12:46:46.700 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:46:46.884 [Info ] CalibrationService Writing flatfieldCorrectionMode ← Off (via bool overload, falls back to string)
+12:46:47.852 [Info ] CalibrationService SetMode: resuming acquisition
+12:46:47.852 [Info ] ViewerService  Xfer.Grab()
+12:47:26.805 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+12:47:26.805 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:47:26.971 [Info ] CalibrationService Writing flatfieldCorrectionMode ← On (via bool overload, falls back to string)
+12:47:27.808 [Info ] CalibrationService SetMode: resuming acquisition
+12:47:27.809 [Info ] ViewerService  Xfer.Grab()
+12:47:44.040 [Debug] CalibrationService Phase -> CapturingFpn
+12:47:44.040 [Info ] CalibrationService CalibrateFPN: pausing acquisition (camera locks FFC features during DMA)
+12:47:44.040 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:47:44.194 [Info ] CalibrationService Writing command flatfieldCalibrationFPN ← true
+12:47:46.595 [Info ] CalibrationService FPN command accepted by camera
+12:47:46.595 [Info ] CalibrationService CalibrateFPN: resuming acquisition
+12:47:46.595 [Info ] ViewerService  Xfer.Grab()
+12:47:46.596 [Debug] CalibrationService Phase -> Idle
+12:47:53.777 [Debug] CalibrationService Phase -> CapturingPrnu
+12:47:53.777 [Info ] CalibrationService CalibratePRNU: pausing acquisition (camera locks FFC features during DMA)
+12:47:53.777 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:47:53.969 [Info ] CalibrationService Writing command flatfieldCalibrationPRNU ← true
+12:47:56.027 [Warn ] CalibrationService flatfieldCalibrationPRNU write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException clpReadRegister 0x8008 => GenCP Host E)
+12:47:56.027 [Info ] CalibrationService CalibratePRNU: resuming acquisition
+12:47:56.027 [Info ] ViewerService  Xfer.Grab()
+12:47:56.028 [Debug] CalibrationService Phase -> Idle
+12:48:28.681 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:48:30.987 [Info ] ViewerService  Xfer.Grab()
+12:48:41.563 [Debug] CalibrationService Phase -> CapturingPrnu
+12:48:41.563 [Info ] CalibrationService CalibratePRNU: pausing acquisition (camera locks FFC features during DMA)
+12:48:41.563 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:48:41.638 [Info ] CalibrationService Writing command flatfieldCalibrationPRNU ← true
+12:48:43.656 [Warn ] CalibrationService flatfieldCalibrationPRNU write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException clpReadRegister 0x8008 => GenCP Host E)
+12:48:43.656 [Info ] CalibrationService CalibratePRNU: resuming acquisition
+12:48:43.657 [Info ] ViewerService  Xfer.Grab()
+12:48:43.659 [Debug] CalibrationService Phase -> Idle
+12:48:47.120 [Debug] CalibrationService Phase -> CapturingFpn
+12:48:47.120 [Info ] CalibrationService CalibrateFPN: pausing acquisition (camera locks FFC features during DMA)
+12:48:47.120 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:48:47.283 [Info ] CalibrationService Writing command flatfieldCalibrationFPN ← true
+12:48:49.665 [Warn ] CalibrationService flatfieldCalibrationFPN write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException Error 0xffffbfe2 writing register at a)
+12:48:49.665 [Info ] CalibrationService CalibrateFPN: resuming acquisition
+12:48:49.665 [Info ] ViewerService  Xfer.Grab()
+12:48:49.666 [Debug] CalibrationService Phase -> Idle
+12:48:52.451 [Debug] CalibrationService Phase -> CapturingPrnu
+12:48:52.451 [Info ] CalibrationService CalibratePRNU: pausing acquisition (camera locks FFC features during DMA)
+12:48:52.451 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:48:52.534 [Info ] CalibrationService Writing command flatfieldCalibrationPRNU ← true
+12:48:54.541 [Warn ] CalibrationService flatfieldCalibrationPRNU write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException clpReadRegister 0x8008 => GenCP Host E)
+12:48:54.541 [Info ] CalibrationService CalibratePRNU: resuming acquisition
+12:48:54.541 [Info ] ViewerService  Xfer.Grab()
+12:48:54.542 [Debug] CalibrationService Phase -> Idle
+12:49:01.938 [Info ] ProfileService Line profile sampling stopped
+12:49:43.962 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+12:49:43.963 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+12:49:44.032 [Info ] CalibrationService Writing flatfieldCorrectionMode ← Off (via bool overload, falls back to string)
+12:49:45.001 [Info ] CalibrationService SetMode: resuming acquisition
+12:49:45.001 [Info ] ViewerService  Xfer.Grab()
+12:50:09.237 [Info ] Shutdown       OnExit
+12:50:09.238 [Debug] FeatureService Periodic feature reload stopped
+12:50:09.239 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+12:50:09.306 [Debug] CameraService  Camera SapLocation disposed
+12:50:09.357 [Debug] CameraService  Grabber SapLocation disposed
+14:41:12.902 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260530.log
+14:41:12.902 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+14:41:12.903 [Info ] Sapera         DisplayStatusMode = Log
+14:41:12.904 [Info ] Sapera         Library version = 9.12.0.2431
+14:41:12.907 [Info ] Telemetry      Telemetry timer starting (500 ms)
+14:41:13.305 [Info ] ViewerService  Host panel attached. HWND=706E4 client=200x100
+14:41:18.587 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+14:41:20.339 [Info ] CameraService  State -> Connecting
+14:41:20.342 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+14:41:22.956 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+14:41:22.957 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+14:41:22.957 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+14:41:22.957 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+14:41:22.958 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+14:41:22.958 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+14:41:22.959 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+14:41:22.967 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+14:41:23.080 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+14:41:23.080 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+14:41:23.080 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+14:41:23.081 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+14:41:27.265 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+14:41:27.380 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+14:41:27.381 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+14:41:27.382 [Info ] CameraService    Feature 'Gain': AVAILABLE
+14:41:27.382 [Info ] CameraService    Feature 'GainRaw': not present
+14:41:27.382 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+14:41:27.382 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+14:41:27.382 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+14:41:27.382 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+14:41:27.382 [Info ] CameraService  Camera resolution / pixel-format probe:
+14:41:27.438 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+14:41:27.438 [Info ] CameraService    OffsetX: not present
+14:41:27.490 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+14:41:27.490 [Info ] CameraService    OffsetY: not present
+14:41:27.490 [Info ] CameraService    SensorWidth: not present
+14:41:27.490 [Info ] CameraService    SensorHeight: not present
+14:41:27.850 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+14:41:27.850 [Info ] CameraService    HeightMax: not present
+14:41:27.955 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+14:41:27.957 [Info ] CameraService  State -> Connected
+14:41:27.960 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+14:41:28.001 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+14:41:28.001 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+14:41:28.009 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+14:41:28.012 [Info ] ViewerService  SapView.Create OK
+14:41:28.023 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+14:41:28.023 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+14:41:28.023 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+14:41:28.092 [Info ] ViewerService  Viewer chain ready
+14:41:28.094 [Debug] FeatureService SapFeature probe created
+14:41:28.094 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+14:41:28.405 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=1 incr=0 unit=''
+14:41:28.405 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=0 incr=1 unit=''
+14:41:28.405 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=14.999 incr=0 unit=''
+14:41:28.405 [Info ] FeatureService Periodic feature reload started (1000 ms)
+14:41:28.422 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+14:41:28.423 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+14:41:28.510 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+14:41:28.511 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+14:41:28.511 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+14:41:28.770 [Info ] CalibrationService Initial camera FFC state: Mode=OFF Target=170 PrnuStatus='Good'
+14:41:28.925 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'Basic'
+14:41:29.080 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_4096'
+14:41:29.286 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+14:41:29.493 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+14:41:29.494 [Debug] CalibrationService Phase -> Idle
+14:41:29.913 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+14:41:29.913 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+14:41:30.039 [Info ] ViewerService  Xfer.Grab()
+14:41:33.964 [Info ] ProfileService Line profile sampling started
+14:42:16.672 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+14:42:16.674 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:42:16.737 [Info ] CalibrationService Writing flatfieldCorrectionMode ← On (via bool overload, falls back to string)
+14:42:17.573 [Info ] CalibrationService SetMode: resuming acquisition
+14:42:17.573 [Info ] ViewerService  Xfer.Grab()
+14:42:19.969 [Debug] CalibrationService Phase -> CapturingFpn
+14:42:19.969 [Info ] CalibrationService CalibrateFPN: pausing acquisition (camera locks FFC features during DMA)
+14:42:19.969 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:42:20.033 [Info ] CalibrationService Writing command flatfieldCalibrationFPN ← true
+14:42:22.415 [Warn ] CalibrationService flatfieldCalibrationFPN write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException Error 0xffffbfe2 writing register at a)
+14:42:22.415 [Info ] CalibrationService CalibrateFPN: resuming acquisition
+14:42:22.415 [Info ] ViewerService  Xfer.Grab()
+14:42:22.417 [Debug] CalibrationService Phase -> Idle
+14:42:23.881 [Debug] CalibrationService Phase -> CapturingPrnu
+14:42:23.881 [Info ] CalibrationService CalibratePRNU: pausing acquisition (camera locks FFC features during DMA)
+14:42:23.881 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:42:24.058 [Info ] CalibrationService Writing command flatfieldCalibrationPRNU ← true
+14:42:26.076 [Warn ] CalibrationService flatfieldCalibrationPRNU write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException clpReadRegister 0x8008 => GenCP Host E)
+14:42:26.076 [Info ] CalibrationService CalibratePRNU: resuming acquisition
+14:42:26.076 [Info ] ViewerService  Xfer.Grab()
+14:42:26.077 [Debug] CalibrationService Phase -> Idle
+14:42:42.927 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+14:42:42.927 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:42:42.993 [Info ] CalibrationService Writing flatfieldCorrectionMode ← Off (via bool overload, falls back to string)
+14:42:43.962 [Info ] CalibrationService SetMode: resuming acquisition
+14:42:43.962 [Info ] ViewerService  Xfer.Grab()
+14:43:05.510 [Info ] ResolutionVM   Apply: pre-rebuild PRNU status = 'Clipping'  (8192 × 2048 @ X=0 → 8192 × 1000 @ X=0)
+14:43:05.511 [Info ] ViewerService  RebuildBuffers: requested 8192 × 1000  OffsetX=0 (wasGrabbing=True)
+14:43:05.511 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:43:05.674 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+14:43:05.730 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View), override w=8192 h=1000 offsetX=0
+14:43:05.730 [Info ] ViewerService  Step 1/3: parking CROP_LEFT at 0 to free the CROP_WIDTH range
+14:43:05.730 [Info ] ViewerService  Step 2/3: Setting SapAcquisition.Prm.CROP_WIDTH = 8192
+14:43:05.730 [Info ] ViewerService  CROP_WIDTH now reports 8192 (requested 8192)
+14:43:05.730 [Info ] ViewerService  Step 3/3: Setting SapAcquisition.Prm.CROP_LEFT = 0
+14:43:05.730 [Info ] ViewerService  CROP_LEFT now reports 0 (requested 0)
+14:43:05.730 [Info ] ViewerService  Setting SapAcquisition.Prm.CROP_HEIGHT = 1000
+14:43:05.730 [Info ] ViewerService  CROP_HEIGHT now reports 1000 (requested 1000)
+14:43:05.748 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=1000 Format=Uint8 PixelDepth=8 Pitch=8192
+14:43:05.754 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+14:43:05.758 [Info ] ViewerService  SapView.Create OK
+14:43:05.759 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+14:43:05.759 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+14:43:05.759 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+14:43:05.793 [Info ] ViewerService  Viewer chain ready
+14:43:05.793 [Info ] ViewerService  Xfer.Grab()
+14:43:05.794 [Info ] ViewerService  RebuildBuffers done. Active buffer = 8192 × 1000  OffsetX=0
+14:43:05.796 [Info ] ResolutionVM   Apply: post-rebuild PRNU status = 'Clipping'
+14:43:27.188 [Info ] ResolutionVM   Apply: pre-rebuild PRNU status = 'Clipping'  (8192 × 1000 @ X=0 → 8192 × 2048 @ X=0)
+14:43:27.188 [Info ] ViewerService  RebuildBuffers: requested 8192 × 2048  OffsetX=0 (wasGrabbing=True)
+14:43:27.188 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:43:27.195 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+14:43:27.219 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View), override w=8192 h=2048 offsetX=0
+14:43:27.219 [Info ] ViewerService  Step 1/3: parking CROP_LEFT at 0 to free the CROP_WIDTH range
+14:43:27.219 [Info ] ViewerService  Step 2/3: Setting SapAcquisition.Prm.CROP_WIDTH = 8192
+14:43:27.219 [Info ] ViewerService  CROP_WIDTH now reports 8192 (requested 8192)
+14:43:27.219 [Info ] ViewerService  Step 3/3: Setting SapAcquisition.Prm.CROP_LEFT = 0
+14:43:27.220 [Info ] ViewerService  CROP_LEFT now reports 0 (requested 0)
+14:43:27.220 [Info ] ViewerService  Setting SapAcquisition.Prm.CROP_HEIGHT = 2048
+14:43:27.220 [Info ] ViewerService  CROP_HEIGHT now reports 2048 (requested 2048)
+14:43:27.243 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+14:43:27.248 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+14:43:27.255 [Info ] ViewerService  SapView.Create OK
+14:43:27.256 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+14:43:27.256 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+14:43:27.257 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+14:43:27.323 [Info ] ViewerService  Viewer chain ready
+14:43:27.323 [Info ] ViewerService  Xfer.Grab()
+14:43:27.324 [Info ] ViewerService  RebuildBuffers done. Active buffer = 8192 × 2048  OffsetX=0
+14:43:27.326 [Info ] ResolutionVM   Apply: post-rebuild PRNU status = 'Clipping'
+14:43:35.163 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:43:36.745 [Info ] ViewerService  Xfer.Grab()
+14:44:27.459 [Info ] ResolutionVM   Apply: pre-rebuild PRNU status = 'Clipping'  (8192 × 2048 @ X=0 → 8192 × 1000 @ X=0)
+14:44:27.459 [Info ] ViewerService  RebuildBuffers: requested 8192 × 1000  OffsetX=0 (wasGrabbing=True)
+14:44:27.459 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:44:27.538 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+14:44:27.587 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View), override w=8192 h=1000 offsetX=0
+14:44:27.587 [Info ] ViewerService  Step 1/3: parking CROP_LEFT at 0 to free the CROP_WIDTH range
+14:44:27.588 [Info ] ViewerService  Step 2/3: Setting SapAcquisition.Prm.CROP_WIDTH = 8192
+14:44:27.588 [Info ] ViewerService  CROP_WIDTH now reports 8192 (requested 8192)
+14:44:27.588 [Info ] ViewerService  Step 3/3: Setting SapAcquisition.Prm.CROP_LEFT = 0
+14:44:27.588 [Info ] ViewerService  CROP_LEFT now reports 0 (requested 0)
+14:44:27.588 [Info ] ViewerService  Setting SapAcquisition.Prm.CROP_HEIGHT = 1000
+14:44:27.588 [Info ] ViewerService  CROP_HEIGHT now reports 1000 (requested 1000)
+14:44:27.594 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=1000 Format=Uint8 PixelDepth=8 Pitch=8192
+14:44:27.599 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+14:44:27.602 [Info ] ViewerService  SapView.Create OK
+14:44:27.606 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+14:44:27.606 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+14:44:27.606 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+14:44:27.641 [Info ] ViewerService  Viewer chain ready
+14:44:27.641 [Info ] ViewerService  Xfer.Grab()
+14:44:27.642 [Info ] ViewerService  RebuildBuffers done. Active buffer = 8192 × 1000  OffsetX=0
+14:44:27.644 [Info ] ResolutionVM   Apply: post-rebuild PRNU status = 'Clipping'
+14:44:57.458 [Info ] ResolutionVM   Apply: pre-rebuild PRNU status = 'Clipping'  (8192 × 1000 @ X=0 → 6000 × 2048 @ X=1200)
+14:44:57.458 [Info ] ViewerService  RebuildBuffers: requested 6000 × 2048  OffsetX=1200 (wasGrabbing=True)
+14:44:57.458 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:44:57.543 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+14:44:57.568 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View), override w=6000 h=2048 offsetX=1200
+14:44:57.568 [Info ] ViewerService  Step 1/3: parking CROP_LEFT at 0 to free the CROP_WIDTH range
+14:44:57.568 [Info ] ViewerService  Step 2/3: Setting SapAcquisition.Prm.CROP_WIDTH = 6000
+14:44:57.568 [Info ] ViewerService  CROP_WIDTH now reports 6000 (requested 6000)
+14:44:57.568 [Info ] ViewerService  Step 3/3: Setting SapAcquisition.Prm.CROP_LEFT = 1200
+14:44:57.569 [Info ] ViewerService  CROP_LEFT now reports 1200 (requested 1200)
+14:44:57.569 [Info ] ViewerService  Setting SapAcquisition.Prm.CROP_HEIGHT = 2048
+14:44:57.569 [Info ] ViewerService  CROP_HEIGHT now reports 2048 (requested 2048)
+14:44:57.577 [Info ] ViewerService  Buffers OK. Count=16 Width=6000 Height=2048 Format=Uint8 PixelDepth=8 Pitch=6000
+14:44:57.583 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+14:44:57.587 [Info ] ViewerService  SapView.Create OK
+14:44:57.587 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+14:44:57.587 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+14:44:57.587 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+14:44:57.647 [Info ] ViewerService  Viewer chain ready
+14:44:57.647 [Info ] ViewerService  Xfer.Grab()
+14:44:57.648 [Info ] ViewerService  RebuildBuffers done. Active buffer = 6000 × 2048  OffsetX=1200
+14:44:57.653 [Info ] ResolutionVM   Apply: post-rebuild PRNU status = 'Clipping'
+14:45:10.762 [Info ] ResolutionVM   Apply: pre-rebuild PRNU status = 'Clipping'  (6000 × 2048 @ X=1200 → 5500 × 2048 @ X=1200)
+14:45:10.762 [Info ] ViewerService  RebuildBuffers: requested 5500 × 2048  OffsetX=1200 (wasGrabbing=True)
+14:45:10.762 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:45:10.961 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+14:45:11.006 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View), override w=5500 h=2048 offsetX=1200
+14:45:11.006 [Info ] ViewerService  Step 1/3: parking CROP_LEFT at 0 to free the CROP_WIDTH range
+14:45:11.006 [Info ] ViewerService  Step 2/3: Setting SapAcquisition.Prm.CROP_WIDTH = 5500
+14:45:11.006 [Info ] ViewerService  CROP_WIDTH now reports 5500 (requested 5500)
+14:45:11.006 [Info ] ViewerService  Step 3/3: Setting SapAcquisition.Prm.CROP_LEFT = 1200
+14:45:11.006 [Info ] ViewerService  CROP_LEFT now reports 1200 (requested 1200)
+14:45:11.006 [Info ] ViewerService  Setting SapAcquisition.Prm.CROP_HEIGHT = 2048
+14:45:11.007 [Info ] ViewerService  CROP_HEIGHT now reports 2048 (requested 2048)
+14:45:11.015 [Info ] ViewerService  Buffers OK. Count=16 Width=5500 Height=2048 Format=Uint8 PixelDepth=8 Pitch=5500
+14:45:11.020 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+14:45:11.024 [Info ] ViewerService  SapView.Create OK
+14:45:11.024 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+14:45:11.024 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+14:45:11.024 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+14:45:11.079 [Info ] ViewerService  Viewer chain ready
+14:45:11.082 [Info ] ViewerService  Xfer.Grab()
+14:45:11.083 [Info ] ViewerService  RebuildBuffers done. Active buffer = 5500 × 2048  OffsetX=1200
+14:45:11.087 [Info ] ResolutionVM   Apply: post-rebuild PRNU status = 'Clipping'
+14:45:25.378 [Info ] ResolutionVM   Apply: pre-rebuild PRNU status = 'Clipping'  (5500 × 2048 @ X=1200 → 8192 × 2048 @ X=0)
+14:45:25.378 [Info ] ViewerService  RebuildBuffers: requested 8192 × 2048  OffsetX=0 (wasGrabbing=True)
+14:45:25.378 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:45:25.420 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+14:45:25.456 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View), override w=8192 h=2048 offsetX=0
+14:45:25.456 [Info ] ViewerService  Step 1/3: parking CROP_LEFT at 0 to free the CROP_WIDTH range
+14:45:25.456 [Info ] ViewerService  Step 2/3: Setting SapAcquisition.Prm.CROP_WIDTH = 8192
+14:45:25.457 [Info ] ViewerService  CROP_WIDTH now reports 8192 (requested 8192)
+14:45:25.457 [Info ] ViewerService  Step 3/3: Setting SapAcquisition.Prm.CROP_LEFT = 0
+14:45:25.457 [Info ] ViewerService  CROP_LEFT now reports 0 (requested 0)
+14:45:25.457 [Info ] ViewerService  Setting SapAcquisition.Prm.CROP_HEIGHT = 2048
+14:45:25.457 [Info ] ViewerService  CROP_HEIGHT now reports 2048 (requested 2048)
+14:45:25.468 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+14:45:25.474 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+14:45:25.480 [Info ] ViewerService  SapView.Create OK
+14:45:25.480 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+14:45:25.480 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+14:45:25.480 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+14:45:25.545 [Info ] ViewerService  Viewer chain ready
+14:45:25.545 [Info ] ViewerService  Xfer.Grab()
+14:45:25.546 [Info ] ViewerService  RebuildBuffers done. Active buffer = 8192 × 2048  OffsetX=0
+14:45:25.548 [Info ] ResolutionVM   Apply: post-rebuild PRNU status = 'Clipping'
+14:46:43.401 [Info ] ResolutionVM   Apply: pre-rebuild PRNU status = 'Clipping'  (8192 × 2048 @ X=0 → 64 × 2048 @ X=7800)
+14:46:43.401 [Info ] ViewerService  RebuildBuffers: requested 64 × 2048  OffsetX=7800 (wasGrabbing=True)
+14:46:43.401 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:46:43.577 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+14:46:43.626 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View), override w=64 h=2048 offsetX=7800
+14:46:43.627 [Info ] ViewerService  Step 1/3: parking CROP_LEFT at 0 to free the CROP_WIDTH range
+14:46:43.627 [Info ] ViewerService  Step 2/3: Setting SapAcquisition.Prm.CROP_WIDTH = 64
+14:46:43.627 [Info ] ViewerService  CROP_WIDTH now reports 64 (requested 64)
+14:46:43.627 [Info ] ViewerService  Step 3/3: Setting SapAcquisition.Prm.CROP_LEFT = 7800
+14:46:43.627 [Info ] ViewerService  CROP_LEFT now reports 7800 (requested 7800)
+14:46:43.627 [Info ] ViewerService  Setting SapAcquisition.Prm.CROP_HEIGHT = 2048
+14:46:43.627 [Info ] ViewerService  CROP_HEIGHT now reports 2048 (requested 2048)
+14:46:43.627 [Info ] ViewerService  Buffers OK. Count=16 Width=64 Height=2048 Format=Uint8 PixelDepth=8 Pitch=64
+14:46:43.632 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+14:46:43.636 [Info ] ViewerService  SapView.Create OK
+14:46:43.637 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+14:46:43.637 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+14:46:43.637 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+14:46:43.638 [Info ] ViewerService  Viewer chain ready
+14:46:43.638 [Info ] ViewerService  Xfer.Grab()
+14:46:43.639 [Info ] ViewerService  RebuildBuffers done. Active buffer = 64 × 2048  OffsetX=7800
+14:46:43.639 [Info ] ResolutionVM   Apply: post-rebuild PRNU status = 'Clipping'
+14:47:02.297 [Info ] ResolutionVM   Apply: pre-rebuild PRNU status = 'Clipping'  (64 × 2048 @ X=7800 → 8192 × 2048 @ X=0)
+14:47:02.297 [Info ] ViewerService  RebuildBuffers: requested 8192 × 2048  OffsetX=0 (wasGrabbing=True)
+14:47:02.297 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+14:47:02.481 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+14:47:02.488 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View), override w=8192 h=2048 offsetX=0
+14:47:02.488 [Info ] ViewerService  Step 1/3: parking CROP_LEFT at 0 to free the CROP_WIDTH range
+14:47:02.488 [Info ] ViewerService  Step 2/3: Setting SapAcquisition.Prm.CROP_WIDTH = 8192
+14:47:02.488 [Info ] ViewerService  CROP_WIDTH now reports 8192 (requested 8192)
+14:47:02.488 [Info ] ViewerService  Step 3/3: Setting SapAcquisition.Prm.CROP_LEFT = 0
+14:47:02.489 [Info ] ViewerService  CROP_LEFT now reports 0 (requested 0)
+14:47:02.489 [Info ] ViewerService  Setting SapAcquisition.Prm.CROP_HEIGHT = 2048
+14:47:02.489 [Info ] ViewerService  CROP_HEIGHT now reports 2048 (requested 2048)
+14:47:02.503 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+14:47:02.508 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+14:47:02.512 [Info ] ViewerService  SapView.Create OK
+14:47:02.513 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+14:47:02.513 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+14:47:02.513 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+14:47:02.578 [Info ] ViewerService  Viewer chain ready
+14:47:02.578 [Info ] ViewerService  Xfer.Grab()
+14:47:02.580 [Info ] ViewerService  RebuildBuffers done. Active buffer = 8192 × 2048  OffsetX=0
+14:47:02.581 [Info ] ResolutionVM   Apply: post-rebuild PRNU status = 'Clipping'
+14:50:57.492 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:10:16.823 [Info ] ViewerService  Xfer.Grab()
+15:10:31.049 [Info ] FeatureService Set Gain: 1 → 2.62646484375 (requested 2.626506024096386)
+15:10:31.204 [Debug] FeatureService BlackLevel range shifted: [-32.00..31.00] → [-85.00..82.00]
+15:10:32.920 [Info ] FeatureService Set Gain: 2.62646484375 → 1.361328125 (requested 1.3614046027861448)
+15:10:33.075 [Debug] FeatureService BlackLevel range shifted: [-85.00..82.00] → [-44.00..42.00]
+15:10:33.517 [Info ] FeatureService Set Gain: 1.361328125 → 1 (requested 1)
+15:10:33.671 [Debug] FeatureService BlackLevel range shifted: [-44.00..42.00] → [-32.00..31.00]
+15:41:12.570 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:46:46.774 [Info ] ViewerService  Xfer.Grab()
+15:46:51.990 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+15:46:51.990 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:46:52.101 [Info ] CalibrationService Writing flatfieldCorrectionMode ← On (via bool overload, falls back to string)
+15:46:52.938 [Info ] CalibrationService SetMode: resuming acquisition
+15:46:52.938 [Info ] ViewerService  Xfer.Grab()
+15:46:54.210 [Debug] CalibrationService Phase -> CapturingFpn
+15:46:54.210 [Info ] CalibrationService CalibrateFPN: pausing acquisition (camera locks FFC features during DMA)
+15:46:54.210 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:46:54.374 [Info ] CalibrationService Writing command flatfieldCalibrationFPN ← true
+15:46:56.757 [Warn ] CalibrationService flatfieldCalibrationFPN write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException Error 0xffffbfe2 writing register at a)
+15:46:56.757 [Info ] CalibrationService CalibrateFPN: resuming acquisition
+15:46:56.757 [Info ] ViewerService  Xfer.Grab()
+15:46:56.758 [Debug] CalibrationService Phase -> Idle
+15:46:57.429 [Debug] CalibrationService Phase -> CapturingPrnu
+15:46:57.429 [Info ] CalibrationService CalibratePRNU: pausing acquisition (camera locks FFC features during DMA)
+15:46:57.429 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:46:57.577 [Info ] CalibrationService Writing command flatfieldCalibrationPRNU ← true
+15:46:59.596 [Warn ] CalibrationService flatfieldCalibrationPRNU write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException clpReadRegister 0x8008 => GenCP Host E)
+15:46:59.596 [Info ] CalibrationService CalibratePRNU: resuming acquisition
+15:46:59.596 [Info ] ViewerService  Xfer.Grab()
+15:46:59.597 [Debug] CalibrationService Phase -> Idle
+15:48:08.376 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:48:23.327 [Info ] ProfileService Line profile sampling stopped
+15:48:23.351 [Info ] Shutdown       OnExit
+15:48:23.352 [Debug] FeatureService Periodic feature reload stopped
+15:48:23.352 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+15:48:23.394 [Debug] CameraService  Camera SapLocation disposed
+15:48:23.450 [Debug] CameraService  Grabber SapLocation disposed
+15:48:33.187 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260530.log
+15:48:33.187 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+15:48:33.188 [Info ] Sapera         DisplayStatusMode = Log
+15:48:33.189 [Info ] Sapera         Library version = 9.12.0.2431
+15:48:33.191 [Info ] Telemetry      Telemetry timer starting (500 ms)
+15:48:34.321 [Info ] ViewerService  Host panel attached. HWND=E096E client=200x100
+15:48:42.881 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+15:48:44.272 [Info ] CameraService  State -> Connecting
+15:48:44.277 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+15:48:46.442 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+15:48:46.443 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+15:48:46.443 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+15:48:46.443 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+15:48:46.443 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+15:48:46.443 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+15:48:46.444 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+15:48:46.449 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+15:48:46.565 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+15:48:46.565 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+15:48:46.565 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+15:48:46.566 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+15:48:50.766 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+15:48:50.882 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+15:48:50.883 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+15:48:50.884 [Info ] CameraService    Feature 'Gain': AVAILABLE
+15:48:50.884 [Info ] CameraService    Feature 'GainRaw': not present
+15:48:50.884 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+15:48:50.884 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+15:48:50.884 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+15:48:50.884 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+15:48:50.884 [Info ] CameraService  Camera resolution / pixel-format probe:
+15:48:50.937 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+15:48:50.938 [Info ] CameraService    OffsetX: not present
+15:48:50.989 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+15:48:50.989 [Info ] CameraService    OffsetY: not present
+15:48:50.989 [Info ] CameraService    SensorWidth: not present
+15:48:50.989 [Info ] CameraService    SensorHeight: not present
+15:48:51.350 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+15:48:51.350 [Info ] CameraService    HeightMax: not present
+15:48:51.453 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+15:48:51.454 [Info ] CameraService  State -> Connected
+15:48:51.455 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+15:48:51.488 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+15:48:51.488 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+15:48:51.495 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+15:48:51.561 [Error] ViewerService  Failed to build viewer chain | InvalidOperationException: Cross-thread operation not valid: Control '' accessed from a thread other than the thread it was created on.
+15:48:51.562 [Debug] FeatureService SapFeature probe created
+15:48:51.562 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+15:48:51.691 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+15:48:51.692 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+15:48:51.873 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=1 incr=0 unit=''
+15:48:51.873 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=0 incr=1 unit=''
+15:48:51.873 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=14.999 incr=0 unit=''
+15:48:51.873 [Info ] FeatureService Periodic feature reload started (1000 ms)
+15:48:51.978 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+15:48:51.978 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+15:48:51.978 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+15:48:52.237 [Info ] CalibrationService Initial camera FFC state: Mode=ON Target=170 PrnuStatus='Clipping'
+15:48:52.392 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'Basic'
+15:48:52.546 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_4096'
+15:48:52.753 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+15:48:52.960 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+15:48:52.962 [Debug] CalibrationService Phase -> Idle
+15:48:53.191 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+15:48:53.191 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+15:49:05.108 [Info ] ProfileService Line profile sampling started
+15:49:06.871 [Info ] ProfileService Line profile sampling stopped
+15:49:20.731 [Info ] FeatureService Set Gain: 1 → 5.8193359375 (requested 5.8192771084337345)
+15:49:20.888 [Debug] FeatureService BlackLevel range shifted: [-32.00..31.00] → [-188.00..183.00]
+15:49:22.051 [Info ] Shutdown       OnExit
+15:49:22.053 [Debug] FeatureService Periodic feature reload stopped
+15:49:22.172 [Debug] CameraService  Camera SapLocation disposed
+15:49:22.180 [Debug] CameraService  Grabber SapLocation disposed
+15:49:53.756 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260530.log
+15:49:53.757 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+15:49:53.758 [Info ] Sapera         DisplayStatusMode = Log
+15:49:53.758 [Info ] Sapera         Library version = 9.12.0.2431
+15:49:53.760 [Info ] Telemetry      Telemetry timer starting (500 ms)
+15:49:54.064 [Info ] ViewerService  Host panel attached. HWND=140972 client=200x100
+15:49:59.967 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+15:50:01.451 [Info ] CameraService  State -> Connecting
+15:50:01.455 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+15:50:03.637 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+15:50:03.639 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+15:50:03.639 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+15:50:03.639 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+15:50:03.640 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+15:50:03.640 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+15:50:03.641 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+15:50:03.647 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+15:50:03.766 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+15:50:03.766 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+15:50:03.766 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+15:50:03.766 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+15:50:07.934 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+15:50:08.049 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+15:50:08.050 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+15:50:08.051 [Info ] CameraService    Feature 'Gain': AVAILABLE
+15:50:08.051 [Info ] CameraService    Feature 'GainRaw': not present
+15:50:08.051 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+15:50:08.051 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+15:50:08.051 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+15:50:08.051 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+15:50:08.051 [Info ] CameraService  Camera resolution / pixel-format probe:
+15:50:08.107 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+15:50:08.108 [Info ] CameraService    OffsetX: not present
+15:50:08.159 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+15:50:08.159 [Info ] CameraService    OffsetY: not present
+15:50:08.159 [Info ] CameraService    SensorWidth: not present
+15:50:08.159 [Info ] CameraService    SensorHeight: not present
+15:50:08.520 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+15:50:08.521 [Info ] CameraService    HeightMax: not present
+15:50:08.625 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+15:50:08.626 [Info ] CameraService  State -> Connected
+15:50:08.630 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+15:50:08.642 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+15:50:08.642 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+15:50:08.648 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+15:50:08.652 [Info ] ViewerService  SapView.Create OK
+15:50:08.653 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+15:50:08.653 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+15:50:08.653 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+15:50:08.719 [Info ] ViewerService  Viewer chain ready
+15:50:08.721 [Debug] FeatureService SapFeature probe created
+15:50:08.721 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+15:50:08.765 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+15:50:08.765 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+15:50:09.032 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=5.8193359375 incr=0 unit=''
+15:50:09.033 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-188..183] current=0 incr=1 unit=''
+15:50:09.033 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=14.999 incr=0 unit=''
+15:50:09.033 [Info ] FeatureService Periodic feature reload started (1000 ms)
+15:50:09.137 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+15:50:09.138 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+15:50:09.138 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+15:50:09.396 [Info ] CalibrationService Initial camera FFC state: Mode=ON Target=170 PrnuStatus='Clipping'
+15:50:09.550 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'Basic'
+15:50:09.706 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_4096'
+15:50:09.913 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+15:50:10.119 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+15:50:10.119 [Debug] CalibrationService Phase -> Idle
+15:50:10.263 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+15:50:10.263 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+15:50:12.896 [Info ] ViewerService  Xfer.Grab()
+15:50:16.481 [Info ] FeatureService Set Gain: 5.8193359375 → 1 (requested 1)
+15:50:16.637 [Debug] FeatureService BlackLevel range shifted: [-188.00..183.00] → [-32.00..31.00]
+15:50:22.231 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+15:50:22.233 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:50:22.321 [Info ] CalibrationService Writing flatfieldCorrectionMode ← Off (via bool overload, falls back to string)
+15:50:23.238 [Info ] CalibrationService SetMode: resuming acquisition
+15:50:23.240 [Info ] ViewerService  Xfer.Grab()
+15:51:23.892 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:52:14.939 [Info ] ViewerService  Xfer.Grab()
+15:52:27.925 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:57:28.861 [Info ] ViewerService  Xfer.Grab()
+15:57:32.017 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:57:33.215 [Info ] ProfileService Line profile sampling started
+15:57:35.212 [Info ] ViewerService  Xfer.Grab()
+15:57:37.471 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:57:40.663 [Info ] ProfileService Line profile sampling stopped
+15:57:41.913 [Info ] ViewerService  Xfer.Grab()
+15:57:43.035 [Info ] ProfileService Line profile sampling started
+15:57:45.534 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+15:57:47.370 [Info ] ProfileService Line profile sampling stopped

@@ -1,0 +1,1302 @@
+﻿11:40:50.525 [Info ] ViewerService  Xfer.Grab()
+11:40:52.773 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+11:40:56.077 [Info ] Shutdown       OnExit
+11:40:56.080 [Debug] FeatureService Periodic feature reload stopped
+11:40:56.081 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+11:40:57.603 [Debug] CameraService  Camera SapLocation disposed
+11:40:57.670 [Debug] CameraService  Grabber SapLocation disposed
+14:56:33.720 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260601.log
+14:56:33.720 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+14:56:33.721 [Info ] Sapera         DisplayStatusMode = Log
+14:56:33.722 [Info ] Sapera         Library version = 9.12.0.2431
+14:56:33.724 [Info ] Telemetry      Telemetry timer starting (500 ms)
+14:56:34.126 [Info ] ViewerService  Host panel attached. HWND=D06DA client=200x100
+14:56:39.221 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+14:56:40.846 [Info ] CameraService  State -> Connecting
+14:56:40.849 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+14:56:43.486 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+14:56:43.486 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+14:56:43.486 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+14:56:43.486 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+14:56:43.487 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+14:56:43.487 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+14:56:43.487 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+14:56:43.499 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+14:56:43.612 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+14:56:43.612 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+14:56:43.612 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+14:56:43.613 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+14:56:47.768 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+14:56:47.883 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+14:56:47.884 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+14:56:47.884 [Info ] CameraService    Feature 'Gain': AVAILABLE
+14:56:47.884 [Info ] CameraService    Feature 'GainRaw': not present
+14:56:47.884 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+14:56:47.884 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+14:56:47.884 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+14:56:47.884 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+14:56:47.884 [Info ] CameraService  Camera resolution / pixel-format probe:
+14:56:47.938 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+14:56:47.938 [Info ] CameraService    OffsetX: not present
+14:56:47.989 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+14:56:47.990 [Info ] CameraService    OffsetY: not present
+14:56:47.990 [Info ] CameraService    SensorWidth: not present
+14:56:47.990 [Info ] CameraService    SensorHeight: not present
+14:56:48.350 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+14:56:48.350 [Info ] CameraService    HeightMax: not present
+14:56:48.454 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+14:56:48.456 [Info ] CameraService  State -> Connected
+14:56:48.457 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+14:56:48.501 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+14:56:48.501 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+14:56:48.510 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+14:56:48.514 [Info ] ViewerService  SapView.Create OK
+14:56:48.515 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+14:56:48.515 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+14:56:48.515 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+14:56:48.574 [Info ] ViewerService  Viewer chain ready
+14:56:48.576 [Debug] FeatureService SapFeature probe created
+14:56:48.576 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+14:56:48.737 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+14:56:48.738 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+14:56:48.887 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=1 incr=0 unit=''
+14:56:48.887 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=0 incr=1 unit=''
+14:56:48.887 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=50 incr=0 unit=''
+14:56:48.887 [Info ] FeatureService Periodic feature reload started (1000 ms)
+14:56:48.992 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+14:56:48.992 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+14:56:48.992 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+14:56:49.251 [Info ] CalibrationService Initial camera FFC state: Mode=OFF Target=200 PrnuStatus='Good'
+14:56:49.405 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'Basic'
+14:56:49.560 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_4096'
+14:56:49.766 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+14:56:49.972 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+14:56:49.973 [Debug] CalibrationService Phase -> Idle
+14:56:50.228 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+14:56:50.228 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+14:56:51.398 [Info ] ViewerService  Xfer.Grab()
+14:56:59.615 [Info ] FeatureService Set ExposureTime: 50 → 4 (requested 4)
+14:57:03.221 [Info ] FeatureService Set ExposureTime: 4 → 7.82 (requested 7.819718875502009)
+14:57:04.229 [Info ] FeatureService Set ExposureTime: 7.82 → 9.73 (requested 9.729578313253011)
+14:57:05.661 [Info ] FeatureService Set ExposureTime: 9.73 → 11.639 (requested 11.639437751004017)
+14:57:14.045 [Info ] Shutdown       OnExit
+14:57:14.046 [Debug] FeatureService Periodic feature reload stopped
+14:57:14.047 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+14:57:14.200 [Debug] CameraService  Camera SapLocation disposed
+14:57:14.252 [Debug] CameraService  Grabber SapLocation disposed
+16:02:24.145 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260601.log
+16:02:24.145 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+16:02:24.147 [Info ] Sapera         DisplayStatusMode = Log
+16:02:24.147 [Info ] Sapera         Library version = 9.12.0.2431
+16:02:24.149 [Info ] Telemetry      Telemetry timer starting (500 ms)
+16:02:24.464 [Info ] ViewerService  Host panel attached. HWND=1807B0 client=200x100
+16:02:31.634 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+16:02:46.187 [Info ] CameraService  State -> Connecting
+16:02:46.191 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+16:02:48.357 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+16:02:48.359 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+16:02:48.359 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+16:02:48.359 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+16:02:48.360 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+16:02:48.360 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+16:02:48.361 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+16:02:48.367 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+16:02:48.485 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+16:02:48.485 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+16:02:48.485 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+16:02:48.485 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+16:02:52.659 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+16:02:52.775 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+16:02:52.776 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+16:02:52.777 [Info ] CameraService    Feature 'Gain': AVAILABLE
+16:02:52.777 [Info ] CameraService    Feature 'GainRaw': not present
+16:02:52.777 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+16:02:52.777 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+16:02:52.777 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+16:02:52.777 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+16:02:52.778 [Info ] CameraService  Camera resolution / pixel-format probe:
+16:02:52.833 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+16:02:52.834 [Info ] CameraService    OffsetX: not present
+16:02:52.885 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+16:02:52.885 [Info ] CameraService    OffsetY: not present
+16:02:52.885 [Info ] CameraService    SensorWidth: not present
+16:02:52.885 [Info ] CameraService    SensorHeight: not present
+16:02:53.246 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+16:02:53.246 [Info ] CameraService    HeightMax: not present
+16:02:53.351 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+16:02:53.352 [Info ] CameraService  State -> Connected
+16:02:53.355 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+16:02:53.392 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+16:02:53.393 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+16:02:53.403 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+16:02:53.407 [Info ] ViewerService  SapView.Create OK
+16:02:53.407 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+16:02:53.407 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+16:02:53.407 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+16:02:53.476 [Info ] ViewerService  Viewer chain ready
+16:02:53.477 [Debug] FeatureService SapFeature probe created
+16:02:53.477 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+16:02:53.660 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+16:02:53.663 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+16:02:53.789 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=1 incr=0 unit=''
+16:02:53.789 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=0 incr=1 unit=''
+16:02:53.789 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=20 incr=0 unit=''
+16:02:53.789 [Info ] FeatureService Periodic feature reload started (1000 ms)
+16:02:53.894 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+16:02:53.895 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+16:02:53.895 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+16:02:54.154 [Info ] CalibrationService Initial camera FFC state: Mode=ON Target=150 PrnuStatus='Good'
+16:02:54.309 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'LowPass'
+16:02:54.463 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_2048'
+16:02:54.670 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+16:02:54.876 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+16:02:54.878 [Debug] CalibrationService Phase -> Idle
+16:02:55.151 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+16:02:55.152 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+16:02:59.151 [Info ] ViewerService  Xfer.Grab()
+16:07:56.129 [Error] Dispatcher     Unhandled UI exception | InvalidOperationException: 'System.Windows.Documents.Run' is not a Visual or Visual3D.
+16:08:13.082 [Info ] FeatureService Set Gain: 1 → 4.54248046875 (requested 4.542553191489362)
+16:08:15.826 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+16:08:27.697 [Info ] ViewerService  Xfer.Grab()
+16:08:41.777 [Info ] FeatureService Set Gain: 4.54248046875 → 7.77392578125 (requested 7.773863447473404)
+16:08:42.124 [Info ] FeatureService Set Gain: 7.77392578125 → 7.77001953125 (requested 7.77)
+16:09:02.022 [Debug] FeatureService SetBlackLevel: requested 10.3883 clamped to 10.0000 (range [-32.00..31.00] type=Int64)
+16:09:02.120 [Info ] FeatureService Set BlackLevel: 0 → 10 (requested 10)
+16:09:02.606 [Debug] FeatureService SetBlackLevel: requested 14.7447 clamped to 15.0000 (range [-32.00..31.00] type=Int64)
+16:09:02.704 [Info ] FeatureService Set BlackLevel: 10 → 15 (requested 15)
+16:09:06.585 [Debug] FeatureService SetBlackLevel: requested 28.4043 clamped to 28.0000 (range [-32.00..31.00] type=Int64)
+16:09:06.684 [Info ] FeatureService Set BlackLevel: 15 → 28 (requested 28)
+16:09:10.363 [Info ] FeatureService Set Gain: 7.77001953125 → 8.775390625 (requested 8.77533868018617)
+16:09:10.672 [Info ] FeatureService Set Gain: 8.775390625 → 9.1103515625 (requested 9.110445063164892)
+16:09:11.434 [Info ] FeatureService Set Gain: 9.1103515625 → 5.855224609375 (requested 5.855125914228723)
+16:09:13.041 [Info ] FeatureService Set Gain: 5.855224609375 → 8.94287109375 (requested 8.942990566821807)
+16:09:19.014 [Info ] FeatureService Resetting Gain/BlackLevel/ExposureTime to initial-captured values
+16:09:19.061 [Info ] FeatureService Set Gain: 8.94287109375 → 1 (requested 1)
+16:09:19.366 [Info ] FeatureService Set BlackLevel: 28 → 0 (requested 0)
+16:09:27.408 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+16:09:27.408 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+16:09:27.504 [Info ] CalibrationService Writing flatfieldCorrectionMode ← Off (via bool overload, falls back to string)
+16:09:28.473 [Info ] CalibrationService SetMode: resuming acquisition
+16:09:28.473 [Info ] ViewerService  Xfer.Grab()
+16:09:32.914 [Info ] FeatureService Set Gain: 1 → 3.561279296875 (requested 3.5611702127659575)
+16:09:34.793 [Info ] FeatureService Set Gain: 3.561279296875 → 3.56005859375 (requested 3.56)
+16:09:38.972 [Debug] FeatureService SetBlackLevel: requested 8.2101 clamped to 8.0000 (range [-32.00..31.00] type=Int64)
+16:09:39.070 [Info ] FeatureService Set BlackLevel: 0 → 8 (requested 8)
+16:09:40.396 [Debug] FeatureService SetBlackLevel: requested 17.7181 clamped to 18.0000 (range [-32.00..31.00] type=Int64)
+16:09:40.495 [Info ] FeatureService Set BlackLevel: 8 → 18 (requested 18)
+16:09:41.508 [Debug] FeatureService SetBlackLevel: requested 29.7287 clamped to 30.0000 (range [-32.00..31.00] type=Int64)
+16:09:41.607 [Info ] FeatureService Set BlackLevel: 18 → 30 (requested 30)
+16:09:45.052 [Debug] FeatureService SetBlackLevel: requested 7.5479 clamped to 8.0000 (range [-32.00..31.00] type=Int64)
+16:09:45.150 [Info ] FeatureService Set BlackLevel: 30 → 8 (requested 8)
+16:09:48.956 [Info ] FeatureService Set Gain: 3.56005859375 → 6.408447265625 (requested 6.408462849069148)
+16:09:50.297 [Info ] FeatureService Set Gain: 6.408447265625 → 8.20361328125 (requested 8.203660031582448)
+16:09:54.358 [Debug] FeatureService SetBlackLevel: requested 26.7660 clamped to 27.0000 (range [-32.00..31.00] type=Int64)
+16:09:54.457 [Info ] FeatureService Set BlackLevel: 8 → 27 (requested 27)
+16:10:00.086 [Debug] FeatureService SetBlackLevel: requested 0.0239 clamped to 0.0000 (range [-32.00..31.00] type=Int64)
+16:10:00.184 [Info ] FeatureService Set BlackLevel: 27 → 0 (requested 0)
+16:10:35.154 [Info ] FeatureService Set Gain: 8.20361328125 → 10 (requested 10)
+16:10:36.118 [Info ] FeatureService Set Gain: 10 → 5.594482421875 (requested 5.59457072805851)
+16:11:23.891 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+16:11:23.897 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+16:11:23.987 [Info ] CalibrationService Writing flatfieldCorrectionMode ← On (via bool overload, falls back to string)
+16:11:24.771 [Info ] CalibrationService SetMode: resuming acquisition
+16:11:24.772 [Info ] ViewerService  Xfer.Grab()
+16:11:30.555 [Info ] CalibrationService SetTarget: pausing acquisition (camera locks FFC features during DMA)
+16:11:30.555 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+16:11:30.637 [Debug] CalibrationService Phase -> CapturingFpn
+16:11:30.968 [Info ] CalibrationService flatfieldCalibrationTarget = 100
+16:11:30.968 [Info ] CalibrationService SetTarget: resuming acquisition
+16:11:30.974 [Info ] ViewerService  Xfer.Grab()
+16:11:30.975 [Info ] CalibrationService CalibrateFPN: pausing acquisition (camera locks FFC features during DMA)
+16:11:30.975 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+16:11:31.182 [Info ] CalibrationService Writing command flatfieldCalibrationFPN ← true
+16:11:33.365 [Warn ] CalibrationService flatfieldCalibrationFPN write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException Error 0xffffbfe2 writing register at a)
+16:11:33.366 [Info ] CalibrationService CalibrateFPN: resuming acquisition
+16:11:33.366 [Info ] ViewerService  Xfer.Grab()
+16:11:33.367 [Debug] CalibrationService Phase -> Idle
+16:11:36.461 [Debug] CalibrationService Phase -> CapturingPrnu
+16:11:36.461 [Info ] CalibrationService CalibratePRNU: pausing acquisition (camera locks FFC features during DMA)
+16:11:36.461 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+16:11:36.644 [Info ] CalibrationService Writing command flatfieldCalibrationPRNU ← true
+16:11:38.653 [Warn ] CalibrationService flatfieldCalibrationPRNU write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException clpReadRegister 0x8008 => GenCP Host E)
+16:11:38.653 [Info ] CalibrationService CalibratePRNU: resuming acquisition
+16:11:38.653 [Info ] ViewerService  Xfer.Grab()
+16:11:38.654 [Debug] CalibrationService Phase -> Idle
+16:12:18.508 [Info ] ProfileService Line profile sampling started
+16:12:25.497 [Info ] ProfileService Line profile sampling stopped
+16:12:35.871 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+16:32:32.433 [Info ] Shutdown       OnExit
+16:32:32.441 [Debug] FeatureService Periodic feature reload stopped
+16:32:32.441 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+16:32:32.565 [Debug] CameraService  Camera SapLocation disposed
+16:32:32.646 [Debug] CameraService  Grabber SapLocation disposed
+16:32:37.217 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260601.log
+16:32:37.217 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+16:32:37.219 [Info ] Sapera         DisplayStatusMode = Log
+16:32:37.219 [Info ] Sapera         Library version = 9.12.0.2431
+16:32:37.222 [Info ] Telemetry      Telemetry timer starting (500 ms)
+16:32:37.531 [Info ] ViewerService  Host panel attached. HWND=E0790 client=200x100
+16:32:44.258 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+16:32:45.789 [Info ] CameraService  State -> Connecting
+16:32:45.795 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+16:32:48.021 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+16:32:48.022 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+16:32:48.022 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+16:32:48.022 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+16:32:48.023 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+16:32:48.023 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+16:32:48.024 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+16:32:48.033 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+16:32:48.159 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+16:32:48.159 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+16:32:48.159 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+16:32:48.159 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+16:32:52.356 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+16:32:52.471 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+16:32:52.473 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+16:32:52.473 [Info ] CameraService    Feature 'Gain': AVAILABLE
+16:32:52.473 [Info ] CameraService    Feature 'GainRaw': not present
+16:32:52.473 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+16:32:52.473 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+16:32:52.473 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+16:32:52.474 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+16:32:52.474 [Info ] CameraService  Camera resolution / pixel-format probe:
+16:32:52.529 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+16:32:52.529 [Info ] CameraService    OffsetX: not present
+16:32:52.582 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+16:32:52.582 [Info ] CameraService    OffsetY: not present
+16:32:52.582 [Info ] CameraService    SensorWidth: not present
+16:32:52.582 [Info ] CameraService    SensorHeight: not present
+16:32:52.943 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+16:32:52.943 [Info ] CameraService    HeightMax: not present
+16:32:53.046 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+16:32:53.047 [Info ] CameraService  State -> Connected
+16:32:53.050 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+16:32:53.063 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+16:32:53.063 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+16:32:53.069 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+16:32:53.080 [Info ] ViewerService  SapView.Create OK
+16:32:53.081 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+16:32:53.081 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+16:32:53.081 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+16:32:53.151 [Info ] ViewerService  Viewer chain ready
+16:32:53.152 [Debug] FeatureService SapFeature probe created
+16:32:53.152 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+16:32:53.226 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+16:32:53.227 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+16:32:53.463 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=5.594482421875 incr=0 unit=''
+16:32:53.463 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=0 incr=1 unit=''
+16:32:53.463 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=20 incr=0 unit=''
+16:32:53.463 [Info ] FeatureService Periodic feature reload started (1000 ms)
+16:32:53.567 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+16:32:53.568 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+16:32:53.568 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+16:32:53.826 [Info ] CalibrationService Initial camera FFC state: Mode=ON Target=100 PrnuStatus='Good'
+16:32:53.981 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'LowPass'
+16:32:54.136 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_2048'
+16:32:54.342 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+16:32:54.549 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+16:32:54.550 [Debug] CalibrationService Phase -> Idle
+16:32:54.733 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+16:32:54.733 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+16:32:55.520 [Info ] ViewerService  Xfer.Grab()
+16:33:08.172 [Info ] FeatureService Set Gain: 5.594482421875 → 2.413818359375 (requested 2.413759530308735)
+16:33:09.495 [Info ] FeatureService Set Gain: 2.413818359375 → 1.36572265625 (requested 1.3656255882906625)
+16:33:10.915 [Info ] FeatureService Set Gain: 1.36572265625 → 6.064453125 (requested 6.064517836972892)
+16:33:14.961 [Info ] FeatureService Set Gain: 6.064453125 → 5.052490234375 (requested 5.0524049322289155)
+16:33:15.223 [Info ] FeatureService Set Gain: 5.052490234375 → 5.016357421875 (requested 5.016260353915663)
+16:33:16.160 [Info ] FeatureService Set Gain: 5.016357421875 → 3.426025390625 (requested 3.425995976091867)
+16:33:17.086 [Info ] FeatureService Set Gain: 3.426025390625 → 2.341796875 (requested 2.34168804122741)
+16:33:23.235 [Info ] FeatureService Set Gain: 2.341796875 → 5.341796875 (requested 5.341796874999999)
+16:33:24.238 [Info ] FeatureService Set Gain: 5.341796875 → 7.257568359375 (requested 7.257459525602409)
+16:33:27.818 [Info ] FeatureService Set Gain: 7.257568359375 → 5.197265625 (requested 5.197327395519579)
+16:33:30.537 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+16:33:35.483 [Info ] Shutdown       OnExit
+16:33:35.484 [Debug] FeatureService Periodic feature reload stopped
+16:33:35.484 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+16:33:35.554 [Debug] CameraService  Camera SapLocation disposed
+16:33:35.605 [Debug] CameraService  Grabber SapLocation disposed
+18:14:58.327 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260601.log
+18:14:58.327 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+18:14:58.328 [Info ] Sapera         DisplayStatusMode = Log
+18:14:58.328 [Info ] Sapera         Library version = 9.12.0.2431
+18:14:58.331 [Info ] Telemetry      Telemetry timer starting (500 ms)
+18:14:58.730 [Info ] ViewerService  Host panel attached. HWND=1B087E client=200x100
+18:15:07.650 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+18:15:09.089 [Info ] CameraService  State -> Connecting
+18:15:09.091 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+18:15:11.806 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+18:15:11.806 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+18:15:11.806 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+18:15:11.806 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+18:15:11.807 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+18:15:11.807 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+18:15:11.807 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+18:15:11.820 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+18:15:11.935 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+18:15:11.935 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+18:15:11.935 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+18:15:11.936 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+18:15:16.138 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+18:15:16.253 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+18:15:16.254 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+18:15:16.254 [Info ] CameraService    Feature 'Gain': AVAILABLE
+18:15:16.254 [Info ] CameraService    Feature 'GainRaw': not present
+18:15:16.254 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+18:15:16.254 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+18:15:16.254 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+18:15:16.254 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+18:15:16.254 [Info ] CameraService  Camera resolution / pixel-format probe:
+18:15:16.310 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+18:15:16.310 [Info ] CameraService    OffsetX: not present
+18:15:16.362 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+18:15:16.362 [Info ] CameraService    OffsetY: not present
+18:15:16.362 [Info ] CameraService    SensorWidth: not present
+18:15:16.362 [Info ] CameraService    SensorHeight: not present
+18:15:16.723 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+18:15:16.723 [Info ] CameraService    HeightMax: not present
+18:15:16.827 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+18:15:16.838 [Info ] CameraService  State -> Connected
+18:15:16.839 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+18:15:16.874 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+18:15:16.874 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+18:15:16.888 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+18:15:16.892 [Info ] ViewerService  SapView.Create OK
+18:15:16.893 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+18:15:16.893 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+18:15:16.893 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+18:15:16.958 [Info ] ViewerService  Viewer chain ready
+18:15:16.961 [Debug] FeatureService SapFeature probe created
+18:15:16.961 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+18:15:17.272 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=5.197265625 incr=0 unit=''
+18:15:17.272 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=0 incr=1 unit=''
+18:15:17.272 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=20 incr=0 unit=''
+18:15:17.272 [Info ] FeatureService Periodic feature reload started (1000 ms)
+18:15:17.332 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+18:15:17.334 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+18:15:17.378 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+18:15:17.378 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+18:15:17.378 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+18:15:17.637 [Info ] CalibrationService Initial camera FFC state: Mode=ON Target=100 PrnuStatus='Good'
+18:15:17.792 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'LowPass'
+18:15:17.947 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_2048'
+18:15:18.156 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+18:15:18.362 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+18:15:18.364 [Debug] CalibrationService Phase -> Idle
+18:15:18.844 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+18:15:18.844 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+18:15:24.376 [Info ] ViewerService  Xfer.Grab()
+18:15:58.945 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+18:15:59.728 [Info ] ViewerService  Xfer.Grab()
+18:16:09.178 [Info ] FeatureService Set Gain: 5.197265625 → 1 (requested 1)
+18:16:09.179 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:16:09.334 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:16:09.335 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:11.005 [Info ] FeatureService Set Gain: 1 → 4.072265625 (requested 4.072289156626506)
+18:16:11.005 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:16:11.159 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:16:11.159 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:12.817 [Debug] FeatureService SetBlackLevel: requested 19.9880 clamped to 20.0000 (range [-32.00..31.00] type=Int64)
+18:16:12.915 [Info ] FeatureService Set BlackLevel: 0 → 20 (requested 20)
+18:16:12.915 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:16:12.916 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.07)
+18:16:12.916 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:14.070 [Info ] FeatureService Set BlackLevel: 20 → 31 (requested 31)
+18:16:14.070 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:16:14.071 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.07)
+18:16:14.071 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:16.542 [Debug] FeatureService SetBlackLevel: requested -29.4699 clamped to -29.0000 (range [-32.00..31.00] type=Int64)
+18:16:16.641 [Info ] FeatureService Set BlackLevel: 31 → -29 (requested -29)
+18:16:16.641 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:16:16.641 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.07)
+18:16:16.641 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:18.814 [Info ] FeatureService Set Gain: 4.072265625 → 9.168701171875 (requested 9.168651167168674)
+18:16:18.814 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:16:18.968 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -29.00)
+18:16:18.968 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:20.125 [Info ] FeatureService Set Gain: 9.168701171875 → 4.903564453125 (requested 4.903640930911145)
+18:16:20.125 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:16:20.280 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -29.00)
+18:16:20.280 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:22.136 [Info ] FeatureService Set Gain: 4.903564453125 → 2.73486328125 (requested 2.734889754329818)
+18:16:22.136 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:16:22.291 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -29.00)
+18:16:22.292 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:23.958 [Info ] FeatureService Set Gain: 2.73486328125 → 2.72998046875 (requested 2.73)
+18:16:23.959 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:16:24.113 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -29.00)
+18:16:24.113 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:24.573 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:16:24.727 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -29.00)
+18:16:24.727 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:24.778 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:16:24.933 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -29.00)
+18:16:24.933 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:24.983 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:16:25.137 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -29.00)
+18:16:25.138 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:16:25.194 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:16:25.348 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -29.00)
+18:16:25.349 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:17:40.787 [Debug] FeatureService SetBlackLevel: requested 12.7470 clamped to 13.0000 (range [-32.00..31.00] type=Int64)
+18:17:40.886 [Info ] FeatureService Set BlackLevel: -29 → 13 (requested 13)
+18:17:40.886 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:17:40.886 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.73)
+18:17:40.887 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:17:41.746 [Info ] FeatureService Set BlackLevel: 13 → 18 (requested 18)
+18:17:41.748 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:17:41.748 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.73)
+18:17:41.749 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:17:46.162 [Debug] FeatureService SetBlackLevel: requested 60.0000 clamped to 31.0000 (range [-32.00..31.00] type=Int64)
+18:17:46.261 [Info ] FeatureService Set BlackLevel: 18 → 31 (requested 31)
+18:17:46.261 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:17:46.261 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.73)
+18:17:46.261 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:17:50.181 [Info ] FeatureService Set Gain: 2.72998046875 → 10 (requested 10)
+18:17:50.181 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:17:50.336 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 31.00)
+18:17:50.350 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:17:55.377 [Debug] FeatureService SetBlackLevel: requested 200.0000 clamped to 31.0000 (range [-32.00..31.00] type=Int64)
+18:17:55.475 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:17:55.475 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 10.00)
+18:17:55.475 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 20.00)
+18:17:59.192 [Info ] FeatureService Set ExposureTime: 20 → 64.691 (requested 64.69071084337351)
+18:17:59.192 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:17:59.192 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 10.00)
+18:17:59.244 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 31.00)
+18:18:00.625 [Info ] FeatureService Set ExposureTime: 64.691 → 99.111 (requested 99.111)
+18:18:00.625 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:18:00.625 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 10.00)
+18:18:00.677 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 31.00)
+18:18:01.845 [Info ] FeatureService Set ExposureTime: 99.111 → 4 (requested 4)
+18:18:01.845 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:18:01.845 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 10.00)
+18:18:01.896 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 31.00)
+18:18:04.723 [Info ] FeatureService Set ExposureTime: 4 → 19.661 (requested 19.660847389558235)
+18:18:04.723 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:18:04.723 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 10.00)
+18:18:04.774 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 31.00)
+18:18:06.754 [Error] Dispatcher     Unhandled UI exception | InvalidOperationException: 'System.Windows.Documents.Run' is not a Visual or Visual3D.
+18:21:39.803 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+18:25:49.651 [Info ] Shutdown       OnExit
+18:25:49.661 [Debug] FeatureService Periodic feature reload stopped
+18:25:49.661 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+18:25:49.840 [Debug] CameraService  Camera SapLocation disposed
+18:25:49.919 [Debug] CameraService  Grabber SapLocation disposed
+18:27:16.662 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260601.log
+18:27:16.662 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+18:27:16.664 [Info ] Sapera         DisplayStatusMode = Log
+18:27:16.664 [Info ] Sapera         Library version = 9.12.0.2431
+18:27:16.666 [Info ] Telemetry      Telemetry timer starting (500 ms)
+18:27:16.981 [Info ] ViewerService  Host panel attached. HWND=2F07B4 client=200x100
+18:27:23.478 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+18:27:24.534 [Info ] CameraService  State -> Connecting
+18:27:24.536 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+18:27:26.739 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+18:27:26.740 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+18:27:26.740 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+18:27:26.740 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+18:27:26.741 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+18:27:26.741 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+18:27:26.742 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+18:27:26.748 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+18:27:26.863 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+18:27:26.863 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+18:27:26.863 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+18:27:26.864 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+18:27:31.032 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+18:27:31.148 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+18:27:31.149 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+18:27:31.149 [Info ] CameraService    Feature 'Gain': AVAILABLE
+18:27:31.149 [Info ] CameraService    Feature 'GainRaw': not present
+18:27:31.149 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+18:27:31.149 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+18:27:31.149 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+18:27:31.150 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+18:27:31.150 [Info ] CameraService  Camera resolution / pixel-format probe:
+18:27:31.203 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+18:27:31.203 [Info ] CameraService    OffsetX: not present
+18:27:31.255 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+18:27:31.255 [Info ] CameraService    OffsetY: not present
+18:27:31.255 [Info ] CameraService    SensorWidth: not present
+18:27:31.255 [Info ] CameraService    SensorHeight: not present
+18:27:31.616 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+18:27:31.616 [Info ] CameraService    HeightMax: not present
+18:27:31.720 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+18:27:31.720 [Info ] CameraService  State -> Connected
+18:27:31.721 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+18:27:31.756 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+18:27:31.756 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+18:27:31.762 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+18:27:31.766 [Info ] ViewerService  SapView.Create OK
+18:27:31.766 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+18:27:31.766 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+18:27:31.766 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+18:27:31.835 [Info ] ViewerService  Viewer chain ready
+18:27:31.837 [Debug] FeatureService SapFeature probe created
+18:27:31.838 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+18:27:32.148 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=10 incr=0 unit=''
+18:27:32.148 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=31 incr=1 unit=''
+18:27:32.148 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=19.644 incr=0 unit=''
+18:27:32.149 [Info ] FeatureService Periodic feature reload started (1000 ms)
+18:27:32.172 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+18:27:32.173 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+18:27:32.254 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+18:27:32.254 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+18:27:32.254 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+18:27:32.513 [Info ] CalibrationService Initial camera FFC state: Mode=ON Target=100 PrnuStatus='Good'
+18:27:32.668 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'LowPass'
+18:27:32.823 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_2048'
+18:27:33.029 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+18:27:33.235 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+18:27:33.237 [Debug] CalibrationService Phase -> Idle
+18:27:33.669 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+18:27:33.669 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+18:27:36.709 [Info ] ViewerService  Xfer.Grab()
+18:27:48.759 [Info ] FeatureService Set Gain: 10 → 1.072265625 (requested 1.072289156626506)
+18:27:48.759 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:27:48.914 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 31.00)
+18:27:48.914 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:27:49.583 [Info ] FeatureService Set Gain: 1.072265625 → 8.48193359375 (requested 8.481927710843374)
+18:27:49.583 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:27:49.738 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 31.00)
+18:27:49.738 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:27:50.141 [Info ] FeatureService Set Gain: 8.48193359375 → 2.77099609375 (requested 2.7710843373493974)
+18:27:50.141 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:27:50.296 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 31.00)
+18:27:50.296 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:27:52.081 [Debug] FeatureService SetBlackLevel: requested -11.5060 clamped to -12.0000 (range [-32.00..31.00] type=Int64)
+18:27:52.180 [Info ] FeatureService Set BlackLevel: 31 → -12 (requested -12)
+18:27:52.180 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:27:52.180 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:27:52.180 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:27:53.373 [Debug] FeatureService SetBlackLevel: requested 5.2048 clamped to 5.0000 (range [-32.00..31.00] type=Int64)
+18:27:53.472 [Info ] FeatureService Set BlackLevel: -12 → 5 (requested 5)
+18:27:53.472 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:27:53.472 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:27:53.472 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:27:54.169 [Debug] FeatureService SetBlackLevel: requested 25.2410 clamped to 25.0000 (range [-32.00..31.00] type=Int64)
+18:27:54.267 [Info ] FeatureService Set BlackLevel: 5 → 25 (requested 25)
+18:27:54.268 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:27:54.268 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:27:54.268 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:27:55.559 [Debug] FeatureService SetBlackLevel: requested -10.6747 clamped to -11.0000 (range [-32.00..31.00] type=Int64)
+18:27:55.657 [Info ] FeatureService Set BlackLevel: 25 → -11 (requested -11)
+18:27:55.657 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:27:55.657 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:27:55.658 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:27:56.867 [Debug] FeatureService SetBlackLevel: requested -15.5542 clamped to -16.0000 (range [-32.00..31.00] type=Int64)
+18:27:56.966 [Info ] FeatureService Set BlackLevel: -11 → -16 (requested -16)
+18:27:56.966 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:27:56.966 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:27:56.966 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:27:57.558 [Info ] FeatureService Set BlackLevel: -16 → -21 (requested -21)
+18:27:57.558 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:27:57.558 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:27:57.558 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:27:58.864 [Info ] FeatureService Set BlackLevel: -21 → -26 (requested -26)
+18:27:58.864 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:27:58.864 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:27:58.864 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:28:00.842 [Info ] FeatureService Set BlackLevel: -26 → -5 (requested -5)
+18:28:00.842 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:00.842 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:28:00.842 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:28:01.939 [Debug] FeatureService SetBlackLevel: requested 17.2651 clamped to 17.0000 (range [-32.00..31.00] type=Int64)
+18:28:02.037 [Info ] FeatureService Set BlackLevel: -5 → 17 (requested 17)
+18:28:02.037 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:02.037 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:28:02.037 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 19.64)
+18:28:05.448 [Info ] FeatureService Set ExposureTime: 19.644 → 16.588 (requested 16.588224899598394)
+18:28:05.448 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:28:05.448 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:28:05.500 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 17.00)
+18:28:06.881 [Info ] FeatureService Set ExposureTime: 16.588 → 46 (requested 46.000060240963855)
+18:28:06.881 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:28:06.881 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:28:06.933 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 17.00)
+18:28:10.214 [Info ] FeatureService Set ExposureTime: 46 → 18.88 (requested 18.87999598393575)
+18:28:10.214 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:28:10.214 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:28:10.266 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 17.00)
+18:28:11.647 [Info ] FeatureService Set ExposureTime: 18.88 → 16.97 (requested 16.970136546184744)
+18:28:11.647 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:28:11.647 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:28:11.699 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 17.00)
+18:28:14.649 [Info ] FeatureService Set ExposureTime: 16.97 → 22.7 (requested 22.69957831325301)
+18:28:14.649 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:28:14.649 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 2.77)
+18:28:14.701 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 17.00)
+18:28:15.747 [Info ] FeatureService Set Gain: 2.77099609375 → 1.77099609375 (requested 1.77099609375)
+18:28:15.747 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:28:15.902 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 17.00)
+18:28:15.902 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:16.588 [Info ] FeatureService Set Gain: 1.77099609375 → 2.77099609375 (requested 2.77099609375)
+18:28:16.588 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:28:16.743 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 17.00)
+18:28:16.743 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:17.008 [Info ] FeatureService Set Gain: 2.77099609375 → 3.77099609375 (requested 3.77099609375)
+18:28:17.008 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:28:17.163 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 17.00)
+18:28:17.163 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:17.367 [Info ] FeatureService Set Gain: 3.77099609375 → 4.77099609375 (requested 4.77099609375)
+18:28:17.367 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:28:17.522 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 17.00)
+18:28:17.522 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:17.695 [Info ] FeatureService Set Gain: 4.77099609375 → 5.77099609375 (requested 5.77099609375)
+18:28:17.699 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:28:17.853 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 17.00)
+18:28:17.854 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:19.000 [Info ] FeatureService Set BlackLevel: 17 → 12 (requested 12)
+18:28:19.000 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:19.000 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:19.000 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:19.362 [Info ] FeatureService Set BlackLevel: 12 → 7 (requested 7)
+18:28:19.363 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:19.363 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:19.363 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:20.728 [Info ] FeatureService Set BlackLevel: 7 → 2 (requested 2)
+18:28:20.728 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:20.728 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:20.728 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:22.723 [Info ] FeatureService Set BlackLevel: 2 → -3 (requested -3)
+18:28:22.723 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:22.723 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:22.724 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:23.005 [Info ] FeatureService Set BlackLevel: -3 → -8 (requested -8)
+18:28:23.005 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:23.005 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:23.005 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:23.352 [Info ] FeatureService Set BlackLevel: -8 → -13 (requested -13)
+18:28:23.352 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:23.352 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:23.352 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:24.265 [Info ] FeatureService Set BlackLevel: -13 → -18 (requested -18)
+18:28:24.265 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:24.265 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:24.265 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:26.383 [Info ] FeatureService Set BlackLevel: -18 → -13 (requested -13)
+18:28:26.383 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:26.383 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:26.383 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:26.679 [Info ] FeatureService Set BlackLevel: -13 → -8 (requested -8)
+18:28:26.679 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:26.679 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:26.679 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:27.069 [Info ] FeatureService Set BlackLevel: -8 → -3 (requested -3)
+18:28:27.069 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:27.069 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:27.069 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:27.242 [Info ] FeatureService Set BlackLevel: -3 → 2 (requested 2)
+18:28:27.242 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:27.242 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:27.242 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:27.739 [Info ] FeatureService Set BlackLevel: 2 → 7 (requested 7)
+18:28:27.739 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:27.739 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:27.739 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:27.896 [Info ] FeatureService Set BlackLevel: 7 → 12 (requested 12)
+18:28:27.896 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:27.896 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:27.896 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:28.584 [Info ] FeatureService Set BlackLevel: 12 → 17 (requested 17)
+18:28:28.584 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:28.584 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:28.584 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:31.286 [Debug] FeatureService SetBlackLevel: requested -2.4819 clamped to -2.0000 (range [-32.00..31.00] type=Int64)
+18:28:31.385 [Info ] FeatureService Set BlackLevel: 17 → -2 (requested -2)
+18:28:31.385 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:31.385 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:31.385 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:32.730 [Debug] FeatureService SetBlackLevel: requested -0.2289 clamped to -0.0000 (range [-32.00..31.00] type=Int64)
+18:28:32.828 [Info ] FeatureService Set BlackLevel: -2 → 0 (requested -0)
+18:28:32.829 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:28:32.829 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 5.77)
+18:28:32.829 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:33.954 [Info ] FeatureService Set Gain: 5.77099609375 → 1 (requested 1)
+18:28:33.954 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:28:34.109 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:28:34.110 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 22.70)
+18:28:38.670 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+18:32:52.665 [Info ] Shutdown       OnExit
+18:32:52.667 [Debug] FeatureService Periodic feature reload stopped
+18:32:52.667 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+18:32:52.746 [Debug] CameraService  Camera SapLocation disposed
+18:32:52.799 [Debug] CameraService  Grabber SapLocation disposed
+18:39:03.208 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260601.log
+18:39:03.208 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+18:39:03.210 [Info ] Sapera         DisplayStatusMode = Log
+18:39:03.210 [Info ] Sapera         Library version = 9.12.0.2431
+18:39:03.212 [Info ] Telemetry      Telemetry timer starting (500 ms)
+18:39:03.215 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[0.00..0.00] current=0.00 avail=False write=False
+18:39:03.216 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[0.00..0.00] current=0.00 avail=False write=False
+18:39:03.216 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[0.00..0.00] current=0.00 avail=False write=False
+18:39:03.539 [Info ] ViewerService  Host panel attached. HWND=1509D2 client=200x100
+18:39:05.851 [Info ] Shutdown       OnExit
+18:39:07.332 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260601.log
+18:39:07.332 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+18:39:07.333 [Info ] Sapera         DisplayStatusMode = Log
+18:39:07.334 [Info ] Sapera         Library version = 9.12.0.2431
+18:39:07.336 [Info ] Telemetry      Telemetry timer starting (500 ms)
+18:39:07.339 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[0.00..0.00] current=0.00 avail=False write=False
+18:39:07.339 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[0.00..0.00] current=0.00 avail=False write=False
+18:39:07.339 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[0.00..0.00] current=0.00 avail=False write=False
+18:39:07.646 [Info ] ViewerService  Host panel attached. HWND=190720 client=200x100
+18:39:13.896 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+18:39:14.819 [Info ] CameraService  State -> Connecting
+18:39:14.822 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+18:39:16.979 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+18:39:16.979 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+18:39:16.979 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+18:39:16.979 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+18:39:16.980 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+18:39:16.980 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+18:39:16.980 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+18:39:16.983 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+18:39:17.103 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+18:39:17.103 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+18:39:17.103 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+18:39:17.103 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+18:39:21.287 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+18:39:21.403 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+18:39:21.404 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+18:39:21.405 [Info ] CameraService    Feature 'Gain': AVAILABLE
+18:39:21.405 [Info ] CameraService    Feature 'GainRaw': not present
+18:39:21.405 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+18:39:21.405 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+18:39:21.405 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+18:39:21.407 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+18:39:21.407 [Info ] CameraService  Camera resolution / pixel-format probe:
+18:39:21.463 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+18:39:21.463 [Info ] CameraService    OffsetX: not present
+18:39:21.515 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+18:39:21.515 [Info ] CameraService    OffsetY: not present
+18:39:21.515 [Info ] CameraService    SensorWidth: not present
+18:39:21.515 [Info ] CameraService    SensorHeight: not present
+18:39:21.876 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+18:39:21.876 [Info ] CameraService    HeightMax: not present
+18:39:21.980 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+18:39:21.982 [Info ] CameraService  State -> Connected
+18:39:21.985 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+18:39:22.021 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+18:39:22.022 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+18:39:22.029 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+18:39:22.033 [Info ] ViewerService  SapView.Create OK
+18:39:22.034 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+18:39:22.034 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+18:39:22.034 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+18:39:22.104 [Info ] ViewerService  Viewer chain ready
+18:39:22.107 [Debug] FeatureService SapFeature probe created
+18:39:22.107 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+18:39:22.350 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+18:39:22.351 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+18:39:22.418 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=1 incr=0 unit=''
+18:39:22.418 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=0 incr=1 unit=''
+18:39:22.418 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=22.688 incr=0 unit=''
+18:39:22.418 [Info ] FeatureService Periodic feature reload started (1000 ms)
+18:39:22.419 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=1.00 avail=True write=True
+18:39:22.420 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=0.00 avail=True write=True
+18:39:22.420 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[4.00..99.11] current=22.69 avail=True write=True
+18:39:22.523 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+18:39:22.524 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+18:39:22.524 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+18:39:22.783 [Info ] CalibrationService Initial camera FFC state: Mode=ON Target=100 PrnuStatus='Good'
+18:39:22.937 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'LowPass'
+18:39:23.092 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_2048'
+18:39:23.298 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+18:39:23.504 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+18:39:23.506 [Debug] CalibrationService Phase -> Idle
+18:39:23.846 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+18:39:23.846 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+18:39:38.475 [Info ] ViewerService  Xfer.Grab()
+18:39:46.918 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+18:39:46.919 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+18:39:47.080 [Info ] CalibrationService Writing flatfieldCorrectionMode ← Off (via bool overload, falls back to string)
+18:39:47.998 [Info ] CalibrationService SetMode: resuming acquisition
+18:39:47.998 [Info ] ViewerService  Xfer.Grab()
+18:39:53.854 [Info ] FeatureService Set ExposureTime: 22.688 → 15.813 (requested 15.812506024096383)
+18:39:53.855 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[4.00..99.11] current=15.81 avail=True write=True
+18:39:53.855 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:39:53.855 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:39:53.907 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:39:55.288 [Info ] FeatureService Set ExposureTime: 15.813 → 14.285 (requested 14.28461847389558)
+18:39:55.288 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:39:55.288 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:39:55.288 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[4.00..99.11] current=14.29 avail=True write=True
+18:39:55.340 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:39:56.828 [Info ] FeatureService Set Gain: 1 → 1.903564453125 (requested 1.9036144578313254)
+18:39:56.828 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:39:56.829 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=1.90 avail=True write=True
+18:39:56.983 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:39:56.984 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:39:58.261 [Info ] FeatureService Set Gain: 1.903564453125 → 3.204833984375 (requested 3.2047692724021086)
+18:39:58.261 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:39:58.261 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=3.20 avail=True write=True
+18:39:58.415 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:39:58.416 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:39:59.551 [Info ] FeatureService Set Gain: 3.204833984375 → 3.199951171875 (requested 3.2)
+18:39:59.551 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:39:59.706 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:39:59.706 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:39:59.706 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=3.20 avail=True write=True
+18:39:59.759 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:39:59.914 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:39:59.914 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:39:59.914 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=3.20 avail=True write=True
+18:39:59.965 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:00.120 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:00.120 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:00.120 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=3.20 avail=True write=True
+18:40:00.171 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:00.325 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:00.325 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:00.326 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=3.20 avail=True write=True
+18:40:00.378 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:00.533 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:00.533 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:00.533 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=3.20 avail=True write=True
+18:40:00.585 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:00.740 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:00.740 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:00.740 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=3.20 avail=True write=True
+18:40:00.792 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:00.946 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:00.947 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:00.947 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=3.20 avail=True write=True
+18:40:00.998 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:01.152 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:01.152 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:01.152 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=3.20 avail=True write=True
+18:40:07.085 [Info ] FeatureService Set Gain: 3.199951171875 → 4.3203125 (requested 4.320433099585844)
+18:40:07.085 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:07.085 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=4.32 avail=True write=True
+18:40:07.239 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:07.240 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:10.875 [Info ] FeatureService Set Gain: 4.3203125 → 4.320068359375 (requested 4.32)
+18:40:10.875 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:11.030 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:11.030 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:11.031 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=4.32 avail=True write=True
+18:40:11.087 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:11.242 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:11.242 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:11.242 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=4.32 avail=True write=True
+18:40:11.297 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:11.452 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:11.452 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:11.453 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=4.32 avail=True write=True
+18:40:11.503 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:11.657 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:11.657 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:11.657 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=4.32 avail=True write=True
+18:40:25.103 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:25.258 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:25.258 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:25.258 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=4.32 avail=True write=True
+18:40:25.313 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:40:25.468 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:40:25.468 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.29)
+18:40:25.468 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=4.32 avail=True write=True
+18:44:14.410 [Info ] Shutdown       OnExit
+18:44:14.412 [Debug] FeatureService Periodic feature reload stopped
+18:44:14.412 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+18:44:14.510 [Debug] CameraService  Camera SapLocation disposed
+18:44:14.563 [Debug] CameraService  Grabber SapLocation disposed
+18:48:28.235 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260601.log
+18:48:28.236 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+18:48:28.237 [Info ] Sapera         DisplayStatusMode = Log
+18:48:28.237 [Info ] Sapera         Library version = 9.12.0.2431
+18:48:28.239 [Info ] Telemetry      Telemetry timer starting (500 ms)
+18:48:28.242 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[0.00..0.00] current=0.00 avail=False write=False
+18:48:28.242 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[0.00..0.00] current=0.00 avail=False write=False
+18:48:28.243 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[0.00..0.00] current=0.00 avail=False write=False
+18:48:28.564 [Info ] ViewerService  Host panel attached. HWND=200916 client=200x100
+18:48:35.273 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+18:48:36.709 [Info ] CameraService  State -> Connecting
+18:48:36.712 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+18:48:38.831 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+18:48:38.832 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+18:48:38.832 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+18:48:38.832 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+18:48:38.832 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+18:48:38.832 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+18:48:38.832 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+18:48:38.837 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+18:48:38.950 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+18:48:38.950 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+18:48:38.950 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+18:48:38.950 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+18:48:43.097 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+18:48:43.212 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+18:48:43.214 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+18:48:43.214 [Info ] CameraService    Feature 'Gain': AVAILABLE
+18:48:43.214 [Info ] CameraService    Feature 'GainRaw': not present
+18:48:43.214 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+18:48:43.214 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+18:48:43.214 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+18:48:43.215 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+18:48:43.215 [Info ] CameraService  Camera resolution / pixel-format probe:
+18:48:43.270 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+18:48:43.270 [Info ] CameraService    OffsetX: not present
+18:48:43.322 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+18:48:43.322 [Info ] CameraService    OffsetY: not present
+18:48:43.322 [Info ] CameraService    SensorWidth: not present
+18:48:43.322 [Info ] CameraService    SensorHeight: not present
+18:48:43.376 [Info ] Shutdown       OnExit
+18:53:50.190 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260601.log
+18:53:50.190 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+18:53:50.191 [Info ] Sapera         DisplayStatusMode = Log
+18:53:50.192 [Info ] Sapera         Library version = 9.12.0.2431
+18:53:50.194 [Info ] Telemetry      Telemetry timer starting (500 ms)
+18:53:50.197 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[0.00..0.00] current=0.00 avail=False write=False
+18:53:50.197 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[0.00..0.00] current=0.00 avail=False write=False
+18:53:50.203 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[0.00..0.00] current=0.00 avail=False write=False
+18:53:50.509 [Info ] ViewerService  Host panel attached. HWND=380784 client=200x100
+18:54:46.704 [Info ] MainViewModel  CCF selected: C:\Program Files\Teledyne DALSA\Sapera\CamFiles\User\settings_02.ccf
+18:54:47.709 [Info ] CameraService  State -> Connecting
+18:54:47.711 [Info ] CameraService  Connect requested: ccf=C:\Program Files\Teledyne DALSA\Sapera\CamFiles\User\settings_02.ccf
+18:54:49.875 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+18:54:49.877 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+18:54:49.877 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+18:54:49.877 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+18:54:49.877 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+18:54:49.878 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+18:54:49.878 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+18:54:49.885 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Program Files\Teledyne DALSA\Sapera\CamFiles\User\settings_02.ccf'
+18:54:50.005 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+18:54:50.005 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+18:54:50.005 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+18:54:50.006 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+18:54:54.191 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+18:54:54.306 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+18:54:54.307 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+18:54:54.307 [Info ] CameraService    Feature 'Gain': AVAILABLE
+18:54:54.307 [Info ] CameraService    Feature 'GainRaw': not present
+18:54:54.307 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+18:54:54.307 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+18:54:54.307 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+18:54:54.307 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+18:54:54.307 [Info ] CameraService  Camera resolution / pixel-format probe:
+18:54:54.360 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+18:54:54.360 [Info ] CameraService    OffsetX: not present
+18:54:54.412 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+18:54:54.412 [Info ] CameraService    OffsetY: not present
+18:54:54.412 [Info ] CameraService    SensorWidth: not present
+18:54:54.412 [Info ] CameraService    SensorHeight: not present
+18:54:54.772 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+18:54:54.772 [Info ] CameraService    HeightMax: not present
+18:54:54.876 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+18:54:54.878 [Info ] CameraService  State -> Connected
+18:54:54.881 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+18:54:54.916 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+18:54:54.916 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+18:54:54.924 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+18:54:54.929 [Info ] ViewerService  SapView.Create OK
+18:54:54.931 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+18:54:54.931 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+18:54:54.931 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+18:54:54.999 [Info ] ViewerService  Viewer chain ready
+18:54:55.000 [Debug] FeatureService SapFeature probe created
+18:54:55.000 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+18:54:55.208 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+18:54:55.209 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+18:54:55.313 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=4 incr=0 unit=''
+18:54:55.313 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-32..31] current=31 incr=1 unit=''
+18:54:55.313 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=14.266 incr=0 unit=''
+18:54:55.314 [Info ] FeatureService Periodic feature reload started (1000 ms)
+18:54:55.316 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=4.00 avail=True write=True
+18:54:55.318 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=31.00 avail=True write=True
+18:54:55.319 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[4.00..99.11] current=14.27 avail=True write=True
+18:54:55.420 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+18:54:55.421 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+18:54:55.421 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+18:54:55.682 [Info ] CalibrationService Initial camera FFC state: Mode=OFF Target=100 PrnuStatus='Good'
+18:54:55.837 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'LowPass'
+18:54:55.992 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_2048'
+18:54:56.198 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+18:54:56.405 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+18:54:56.406 [Debug] CalibrationService Phase -> Idle
+18:54:56.703 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+18:54:56.703 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+18:55:01.564 [Info ] ViewerService  Xfer.Grab()
+18:55:08.535 [Info ] FeatureService Set Gain: 4 → 4.506103515625 (requested 4.506024096385542)
+18:55:08.535 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=4.51 avail=True write=True
+18:55:08.535 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:55:08.690 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 31.00)
+18:55:08.691 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.27)
+18:55:26.430 [Info ] FeatureService Set BlackLevel: 31 → -32 (requested -32)
+18:55:26.430 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:26.431 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.51)
+18:55:26.431 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=-32.00 avail=True write=True
+18:55:26.431 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.27)
+18:55:29.519 [Info ] FeatureService Set BlackLevel: -32 → 31 (requested 31)
+18:55:29.519 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:29.519 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.51)
+18:55:29.519 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.27)
+18:55:29.519 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=31.00 avail=True write=True
+18:55:31.316 [Info ] FeatureService Set BlackLevel: 31 → -32 (requested -32)
+18:55:31.316 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:31.317 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.51)
+18:55:31.317 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.27)
+18:55:31.317 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=-32.00 avail=True write=True
+18:55:34.118 [Info ] FeatureService Set ExposureTime: 14.266 → 26.107 (requested 26.107128514056225)
+18:55:34.118 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:55:34.118 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.51)
+18:55:34.118 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[4.00..99.11] current=26.11 avail=True write=True
+18:55:34.170 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -32.00)
+18:55:35.786 [Info ] FeatureService Set ExposureTime: 26.107 → 41.768 (requested 41.767975903614456)
+18:55:35.791 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:55:35.791 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.51)
+18:55:35.791 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[4.00..99.11] current=41.77 avail=True write=True
+18:55:35.842 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -32.00)
+18:55:37.389 [Info ] FeatureService Set ExposureTime: 41.768 → 50.935 (requested 50.93530120481927)
+18:55:37.389 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:55:37.389 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.51)
+18:55:37.389 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[4.00..99.11] current=50.94 avail=True write=True
+18:55:37.441 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -32.00)
+18:55:38.822 [Info ] FeatureService Set ExposureTime: 50.935 → 62.776 (requested 62.7764297188755)
+18:55:38.822 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:55:38.822 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.51)
+18:55:38.822 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[4.00..99.11] current=62.78 avail=True write=True
+18:55:38.873 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -32.00)
+18:55:41.648 [Info ] FeatureService Set ExposureTime: 62.776 → 14.648 (requested 14.64767068273092)
+18:55:41.648 [Info ] FeatureService Cross-feature refresh (triggered by write to 'ExposureTime')
+18:55:41.649 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 4.51)
+18:55:41.649 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[4.00..99.11] current=14.65 avail=True write=True
+18:55:41.700 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -32.00)
+18:55:43.769 [Info ] FeatureService Set Gain: 4.506103515625 → 1 (requested 1)
+18:55:43.776 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:55:43.777 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=1.00 avail=True write=True
+18:55:43.931 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current -32.00)
+18:55:43.931 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:46.878 [Debug] FeatureService SetBlackLevel: requested -6.9518 clamped to -7.0000 (range [-32.00..31.00] type=Int64)
+18:55:46.977 [Info ] FeatureService Set BlackLevel: -32 → -7 (requested -7)
+18:55:46.977 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:46.977 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:55:46.977 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:46.977 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=-7.00 avail=True write=True
+18:55:49.732 [Debug] FeatureService SetBlackLevel: requested 7.4217 clamped to 7.0000 (range [-32.00..31.00] type=Int64)
+18:55:49.830 [Info ] FeatureService Set BlackLevel: -7 → 7 (requested 7)
+18:55:49.830 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:49.830 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:55:49.830 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:49.830 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=7.00 avail=True write=True
+18:55:51.541 [Debug] FeatureService SetBlackLevel: requested 13.5783 clamped to 14.0000 (range [-32.00..31.00] type=Int64)
+18:55:51.640 [Info ] FeatureService Set BlackLevel: 7 → 14 (requested 14)
+18:55:51.640 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:51.640 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:55:51.640 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:51.640 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=14.00 avail=True write=True
+18:55:53.099 [Debug] FeatureService SetBlackLevel: requested -4.9759 clamped to -5.0000 (range [-32.00..31.00] type=Int64)
+18:55:53.199 [Info ] FeatureService Set BlackLevel: 14 → -5 (requested -5)
+18:55:53.199 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:53.199 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:55:53.199 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:53.199 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=-5.00 avail=True write=True
+18:55:53.624 [Debug] FeatureService SetBlackLevel: requested -3.2048 clamped to -3.0000 (range [-32.00..31.00] type=Int64)
+18:55:53.723 [Info ] FeatureService Set BlackLevel: -5 → -3 (requested -3)
+18:55:53.723 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:53.723 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:55:53.723 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:53.723 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=-3.00 avail=True write=True
+18:55:54.466 [Debug] FeatureService SetBlackLevel: requested -1.9398 clamped to -2.0000 (range [-32.00..31.00] type=Int64)
+18:55:54.566 [Info ] FeatureService Set BlackLevel: -3 → -2 (requested -2)
+18:55:54.566 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:54.566 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:55:54.566 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:54.566 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=-2.00 avail=True write=True
+18:55:54.857 [Debug] FeatureService SetBlackLevel: requested -1.4337 clamped to -1.0000 (range [-32.00..31.00] type=Int64)
+18:55:54.956 [Info ] FeatureService Set BlackLevel: -2 → -1 (requested -1)
+18:55:54.956 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:54.956 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:55:54.956 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:54.957 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=-1.00 avail=True write=True
+18:55:55.075 [Debug] FeatureService SetBlackLevel: requested -1.1807 clamped to -1.0000 (range [-32.00..31.00] type=Int64)
+18:55:55.173 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:55.174 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:55:55.174 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=-1.00 avail=True write=True
+18:55:55.174 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:55.423 [Debug] FeatureService SetBlackLevel: requested -0.4217 clamped to -0.0000 (range [-32.00..31.00] type=Int64)
+18:55:55.522 [Info ] FeatureService Set BlackLevel: -1 → 0 (requested -0)
+18:55:55.522 [Info ] FeatureService Cross-feature refresh (triggered by write to 'BlackLevel')
+18:55:55.522 [Debug] FeatureService   Gain unchanged after cross-refresh (range [1.00..10.00], current 1.00)
+18:55:55.522 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:55.522 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-32.00..31.00] current=0.00 avail=True write=True
+18:55:57.968 [Info ] FeatureService Set Gain: 1 → 2.37353515625 (requested 2.3734939759036147)
+18:55:57.968 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:55:57.969 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=2.37 avail=True write=True
+18:55:58.123 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:55:58.123 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:55:59.059 [Info ] FeatureService Set Gain: 2.37353515625 → 4.1083984375 (requested 4.108474915286145)
+18:55:59.059 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:55:59.059 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=4.11 avail=True write=True
+18:55:59.214 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:55:59.214 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:56:00.319 [Info ] FeatureService Set Gain: 4.1083984375 → 8.26513671875 (requested 8.265024943524097)
+18:56:00.320 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:56:00.320 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=8.27 avail=True write=True
+18:56:00.475 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:56:00.475 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:56:01.112 [Info ] FeatureService Set Gain: 8.26513671875 → 1 (requested 1)
+18:56:01.112 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+18:56:01.112 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=1.00 avail=True write=True
+18:56:01.266 [Debug] FeatureService   BlackLevel unchanged after cross-refresh (range [-32.00..31.00], current 0.00)
+18:56:01.267 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 14.65)
+18:56:06.368 [Info ] CameraService  State -> Disconnecting
+18:56:06.369 [Debug] CameraService  Lifecycle hook teardown: ViewerService
+18:56:06.370 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+18:56:06.421 [Debug] CameraService  Lifecycle hook teardown: FeatureService
+18:56:06.422 [Debug] FeatureService Periodic feature reload stopped
+18:56:06.422 [Debug] FeatureService Destroying SapFeature probe
+18:56:06.422 [Debug] CameraService  Lifecycle hook teardown: CalibrationService
+18:56:06.422 [Debug] CalibrationService Destroying SapFeature probe
+18:56:06.422 [Debug] CameraService  Lifecycle hook teardown: ImageSaveService
+18:56:06.422 [Info ] CameraService  Disconnect requested; tearing down Sapera objects in reverse-dependency order
+18:56:06.433 [Debug] CameraService  Camera SapLocation disposed
+18:56:06.483 [Debug] CameraService  Grabber SapLocation disposed
+18:56:06.483 [Info ] CameraService  Disconnect: rollback complete
+18:56:06.483 [Info ] CameraService  State -> Disconnected
+18:56:06.483 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[0.00..0.00] current=0.00 avail=False write=False
+18:56:06.483 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[0.00..0.00] current=0.00 avail=False write=False
+18:56:06.483 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[0.00..0.00] current=0.00 avail=False write=False
+18:56:08.902 [Info ] Shutdown       OnExit
+19:14:32.927 [Info ] Startup        SapCameraApp starting. Log file: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\Logs\Application_20260601.log
+19:14:32.927 [Info ] Startup        BaseDir: C:\Users\SBI\Desktop\SAPNEWAPP\SapCameraApp\bin\x64\Debug\
+19:14:32.928 [Info ] Sapera         DisplayStatusMode = Log
+19:14:32.929 [Info ] Sapera         Library version = 9.12.0.2431
+19:14:32.931 [Info ] Telemetry      Telemetry timer starting (500 ms)
+19:14:32.934 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[0.00..0.00] current=0.00 avail=False write=False
+19:14:32.934 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[0.00..0.00] current=0.00 avail=False write=False
+19:14:32.934 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[0.00..0.00] current=0.00 avail=False write=False
+19:14:33.241 [Info ] ViewerService  Host panel attached. HWND=47067E client=200x100
+19:14:41.519 [Info ] MainViewModel  CCF selected: C:\Users\SBI\Desktop\settings_01.ccf
+19:14:42.413 [Info ] CameraService  State -> Connecting
+19:14:42.416 [Info ] CameraService  Connect requested: ccf=C:\Users\SBI\Desktop\settings_01.ccf
+19:14:44.580 [Info ] CameraService  Server enumeration: 3 server(s) total (incl. System).
+19:14:44.581 [Info ] CameraService    [0] 'System' type=None Acq=0 AcqDevice=0
+19:14:44.581 [Info ] CameraService    [1] 'Xtium2-CL_MX4_1' type=Xtium2CLMX4 Acq=6 AcqDevice=0
+19:14:44.581 [Info ] CameraService    [2] 'CameraLink_1' type=CameraLink Acq=0 AcqDevice=1
+19:14:44.582 [Info ] CameraService  Grabber server: 'Xtium2-CL_MX4_1' (index 1, type Xtium2CLMX4, Acq=6)
+19:14:44.582 [Info ] CameraService  Camera server:  'CameraLink_1' (index 2, type CameraLink, AcqDevice=1)
+19:14:44.583 [Info ] CameraService  SapLocation (grabber) created: server='Xtium2-CL_MX4_1' resourceIndex=0
+19:14:44.589 [Info ] CameraService  SapAcquisition ctor OK; ConfigFileName='C:\Users\SBI\Desktop\settings_01.ccf'
+19:14:44.711 [Info ] CameraService  SapAcquisition.Create OK. Label='Xtium2-CL_MX4_1 [ CameraLink Full Mono ]' SerialPort='Xtium2-CL_MX4_1_Serial_0'
+19:14:44.711 [Info ] CameraService    FlatFieldAvailable=True TimeStampAvailable=True BayerAvailable=False NumLuts=1
+19:14:44.711 [Info ] CameraService  SapLocation (camera) created: server='CameraLink_1' resourceIndex=0
+19:14:44.712 [Info ] CameraService  SapAcqDevice ctor OK (readOnly=false)
+19:14:48.877 [Info ] CameraService  SapAcqDevice.Create OK. FeatureCount=82 EventCount=2 FileCount=8 FileAccessAvailable=True
+19:14:48.992 [Info ] CameraService  Camera: Model='LA_CM_08K08A_00_R' Serial='(n/a)' UserID='TDALSA_demo'
+19:14:48.992 [Info ] CameraService  Feature sample (20/82): DeviceModelName, DeviceVendorName, DeviceID, DeviceUserID, DeviceFirmwareVersion, DeviceVersion, DeviceManufacturerInfo, deviceBISTStatus, deviceLEDColorControl, DeviceTemperature, refreshTemperature, deviceInputVoltage, refreshVoltage, UserSetDefaultSelector, UserSetSelector, UserSetLoad, UserSetSave, securityUpgrade, sensorColorType, AcquisitionLineRate
+19:14:48.993 [Info ] CameraService    Feature 'Gain': AVAILABLE
+19:14:48.993 [Info ] CameraService    Feature 'GainRaw': not present
+19:14:48.993 [Info ] CameraService    Feature 'BlackLevel': AVAILABLE
+19:14:48.993 [Info ] CameraService    Feature 'BlackLevelRaw': not present
+19:14:48.993 [Info ] CameraService    Feature 'ExposureTime': AVAILABLE
+19:14:48.993 [Info ] CameraService  Camera flat-field features (9): flatfieldCorrectionMode, flatfieldCorrectionAlgorithm, flatfieldCalibrationTarget, flatfieldCalibrationSampleSize, flatfieldCalibrationROIOffsetX, flatfieldCalibrationROIWidth, flatfieldCalibrationFPN, flatfieldCalibrationPRNU, flatfieldCalibrationPRNUStatus
+19:14:48.993 [Info ] CameraService  Camera resolution / pixel-format probe:
+19:14:49.046 [Info ] CameraService    Width (Int64): current=8192 range=[0..4294967295] incr=1
+19:14:49.046 [Info ] CameraService    OffsetX: not present
+19:14:49.098 [Info ] CameraService    Height (Int64): current=1 range=[0..4294967295] incr=1
+19:14:49.098 [Info ] CameraService    OffsetY: not present
+19:14:49.098 [Info ] CameraService    SensorWidth: not present
+19:14:49.098 [Info ] CameraService    SensorHeight: not present
+19:14:49.458 [Info ] CameraService    WidthMax (Int64): current=8192 range=[-9223372036854775808..9223372036854775807] incr=1
+19:14:49.459 [Info ] CameraService    HeightMax: not present
+19:14:49.563 [Info ] CameraService    PixelFormat (Enum): current='Mono8' entries=[Mono8, Mono12]
+19:14:49.564 [Info ] CameraService  State -> Connected
+19:14:49.565 [Info ] ViewerService  Building viewer chain (Buffers + Xfer + View)
+19:14:49.598 [Info ] ViewerService  Buffers OK. Count=16 Width=8192 Height=2048 Format=Uint8 PixelDepth=8 Pitch=8192
+19:14:49.598 [Info ] ViewerService  Captured CCF defaults: 8192 × 2048  OffsetX=0
+19:14:49.605 [Info ] ViewerService  Xfer OK. Connected=True StartMode=Asynchronous
+19:14:49.610 [Info ] ViewerService  SapView.Create OK
+19:14:49.611 [Debug] ViewerService  SapView.SetParameter(RANGE, 255) [LSB-aligned] returned false: Error in "CorViewSetPrmEx" <View module> - Parameter not available (Range)
+19:14:49.611 [Warn ] ViewerService  RANGE could not be configured (depth=8 desired=255 RangeMin=0 RangeMax=0); using SapView default.
+19:14:49.611 [Info ] ViewerService  View zoom method = INTERPOLATION (smooth scaling)
+19:14:49.670 [Info ] ViewerService  Viewer chain ready
+19:14:49.672 [Debug] FeatureService SapFeature probe created
+19:14:49.672 [Info ] FeatureService Reading initial feature values (Gain, BlackLevel, ExposureTime)
+19:14:49.943 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+19:14:49.948 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+19:14:49.984 [Info ] FeatureService   Gain         : avail=True access=RW type=Double range=[1..10] current=2 incr=0 unit=''
+19:14:49.984 [Info ] FeatureService   BlackLevel   : avail=True access=RW type=Int64 range=[-64..63] current=-40 incr=1 unit=''
+19:14:49.984 [Info ] FeatureService   ExposureTime : avail=True access=RW type=Double range=[4..99.111] current=10 incr=0 unit=''
+19:14:49.984 [Info ] FeatureService Periodic feature reload started (1000 ms)
+19:14:49.986 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=2.00 avail=True write=True
+19:14:49.987 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-64.00..63.00] current=-40.00 avail=True write=True
+19:14:49.988 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[4.00..99.11] current=10.00 avail=True write=True
+19:14:50.089 [Info ] CalibrationService flatfieldCorrectionMode enum entries (3): Off, On, Initialize
+19:14:50.090 [Info ] CalibrationService Camera FFC features: Mode=True(Enum) Target=True(Int64 0..255) FpnCmd=True PrnuCmd=True PrnuStatus=True
+19:14:50.090 [Info ] CalibrationService Mode enum entries resolved: On='On' Off='Off'
+19:14:50.349 [Info ] CalibrationService Initial camera FFC state: Mode=OFF Target=200 PrnuStatus='Good'
+19:14:50.504 [Info ] CalibrationService   flatfieldCorrectionAlgorithm = 'Basic'
+19:14:50.658 [Info ] CalibrationService   flatfieldCalibrationSampleSize = 'Lines_4096'
+19:14:50.865 [Info ] CalibrationService   flatfieldCalibrationROIOffsetX = '1'
+19:14:51.071 [Info ] CalibrationService   flatfieldCalibrationROIWidth = '8192'
+19:14:51.072 [Debug] CalibrationService Phase -> Idle
+19:14:51.439 [Info ] Telemetry      Encoder (SHAFT_ENCODER_COUNT) AVAILABLE
+19:14:51.439 [Info ] Telemetry      Signals available: PixelClk1Present, PoCLActive
+19:14:52.449 [Info ] ViewerService  Xfer.Grab()
+19:14:58.749 [Info ] FeatureService Set Gain: 2 → 3.011962890625 (requested 3.0120481927710845)
+19:14:58.750 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=3.01 avail=True write=True
+19:14:58.750 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+19:14:58.906 [Info ] FeatureService   BlackLevel RANGE shifted: [-64.00..63.00] → [-97.00..94.00]
+19:14:58.906 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 10.00)
+19:14:58.906 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-97.00..94.00] current=-60.00 avail=True write=True
+19:15:00.606 [Info ] FeatureService Set Gain: 3.011962890625 → 2.361328125 (requested 2.3613604809864457)
+19:15:00.606 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+19:15:00.606 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=2.36 avail=True write=True
+19:15:00.760 [Info ] FeatureService   BlackLevel RANGE shifted: [-97.00..94.00] → [-76.00..74.00]
+19:15:00.761 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 10.00)
+19:15:00.761 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-76.00..74.00] current=-47.00 avail=True write=True
+19:15:01.911 [Info ] FeatureService Set Gain: 2.361328125 → 1.457763671875 (requested 1.4577136671686748)
+19:15:01.911 [Info ] FeatureService Cross-feature refresh (triggered by write to 'Gain')
+19:15:01.912 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[1.00..10.00] current=1.46 avail=True write=True
+19:15:02.066 [Info ] FeatureService   BlackLevel RANGE shifted: [-76.00..74.00] → [-47.00..45.00]
+19:15:02.066 [Debug] FeatureService   ExposureTime unchanged after cross-refresh (range [4.00..99.11], current 10.00)
+19:15:02.067 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[-47.00..45.00] current=-29.00 avail=True write=True
+19:15:06.729 [Info ] CalibrationService SetMode: pausing acquisition (camera locks FFC features during DMA)
+19:15:06.730 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+19:15:06.788 [Info ] CalibrationService Writing flatfieldCorrectionMode ← On (via bool overload, falls back to string)
+19:15:07.572 [Info ] CalibrationService SetMode: resuming acquisition
+19:15:07.574 [Info ] ViewerService  Xfer.Grab()
+19:15:13.367 [Info ] CalibrationService SetTarget: pausing acquisition (camera locks FFC features during DMA)
+19:15:13.367 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+19:15:13.430 [Debug] CalibrationService Phase -> CapturingFpn
+19:15:13.768 [Info ] CalibrationService flatfieldCalibrationTarget = 160
+19:15:13.768 [Info ] CalibrationService SetTarget: resuming acquisition
+19:15:13.768 [Info ] ViewerService  Xfer.Grab()
+19:15:13.769 [Info ] CalibrationService CalibrateFPN: pausing acquisition (camera locks FFC features during DMA)
+19:15:13.769 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+19:15:13.975 [Info ] CalibrationService Writing command flatfieldCalibrationFPN ← true
+19:15:16.367 [Warn ] CalibrationService flatfieldCalibrationFPN write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException Error 0xffffbfe2 writing register at a)
+19:15:16.367 [Info ] CalibrationService CalibrateFPN: resuming acquisition
+19:15:16.367 [Info ] ViewerService  Xfer.Grab()
+19:15:16.368 [Debug] CalibrationService Phase -> Idle
+19:15:18.488 [Debug] CalibrationService Phase -> CapturingPrnu
+19:15:18.488 [Info ] CalibrationService CalibratePRNU: pausing acquisition (camera locks FFC features during DMA)
+19:15:18.488 [Info ] ViewerService  Xfer.Freeze() then Wait(2000)
+19:15:18.623 [Info ] CalibrationService Writing command flatfieldCalibrationPRNU ← true
+19:15:20.640 [Warn ] CalibrationService flatfieldCalibrationPRNU write returned false: Error in "CorAcqDeviceSetFeatureValueByName" <Acquisition Device module> - Device contextual error (GenApi: RuntimeException clpReadRegister 0x8008 => GenCP Host E)
+19:15:20.640 [Info ] CalibrationService CalibratePRNU: resuming acquisition
+19:15:20.640 [Info ] ViewerService  Xfer.Grab()
+19:15:20.642 [Debug] CalibrationService Phase -> Idle
+19:15:24.863 [Info ] ProfileService Line profile sampling started
+19:15:28.061 [Info ] ProfileService Line profile sampling stopped
+19:15:29.785 [Info ] CameraService  State -> Disconnecting
+19:15:29.786 [Debug] CameraService  Lifecycle hook teardown: ViewerService
+19:15:29.786 [Info ] ViewerService  Viewer teardown: Xfer.Abort → destroy View → Xfer → Buffers
+19:15:29.840 [Debug] CameraService  Lifecycle hook teardown: FeatureService
+19:15:29.840 [Debug] FeatureService Periodic feature reload stopped
+19:15:29.840 [Debug] FeatureService Destroying SapFeature probe
+19:15:29.840 [Debug] CameraService  Lifecycle hook teardown: CalibrationService
+19:15:29.840 [Debug] CalibrationService Destroying SapFeature probe
+19:15:29.840 [Debug] CameraService  Lifecycle hook teardown: ImageSaveService
+19:15:29.841 [Info ] CameraService  Disconnect requested; tearing down Sapera objects in reverse-dependency order
+19:15:29.859 [Debug] CameraService  Camera SapLocation disposed
+19:15:29.910 [Debug] CameraService  Grabber SapLocation disposed
+19:15:29.910 [Info ] CameraService  Disconnect: rollback complete
+19:15:29.910 [Info ] CameraService  State -> Disconnected
+19:15:29.910 [Info ] CameraControlVM VM ApplyInfo(Gain): range=[0.00..0.00] current=0.00 avail=False write=False
+19:15:29.911 [Info ] CameraControlVM VM ApplyInfo(BlackLevel): range=[0.00..0.00] current=0.00 avail=False write=False
+19:15:29.911 [Info ] CameraControlVM VM ApplyInfo(ExposureTime): range=[0.00..0.00] current=0.00 avail=False write=False
+19:15:31.110 [Info ] Shutdown       OnExit

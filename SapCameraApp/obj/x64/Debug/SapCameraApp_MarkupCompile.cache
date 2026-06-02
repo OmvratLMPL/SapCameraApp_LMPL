@@ -1,0 +1,20 @@
+﻿SapCameraApp
+1.0.0.0
+
+winexe
+C#
+.cs
+D:\OneDrive - Lohia Mechatronik\Desktop\SAPNEWAPP\SAPNEWAPP\SapCameraApp\obj\x64\Debug\
+SapCameraApp
+none
+false
+DEBUG;TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\OneDrive - Lohia Mechatronik\Desktop\SAPNEWAPP\SAPNEWAPP\SapCameraApp\App.xaml
+3-349505601
+
+46-205836877
+210-981755843
+Views\LiveImagePanel.xaml;Views\MainWindow.xaml;Views\ProfileWindow.xaml;
+
+True
+
